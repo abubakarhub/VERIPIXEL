@@ -38,10 +38,10 @@ Vite serves the development dashboard at **http://127.0.0.1:5173** and proxies A
 One Vercel project serves the frontend and the FastAPI API. Private Vercel Blob stores cases, evidence and labels so reports survive function restarts.
 
 1. Keep **Root Directory** at `./` and select **FastAPI**. Leave the Build, Install and Output Directory overrides disabled so Vercel uses `vercel.json`.
-2. In the project's **Storage** tab, create and connect a **private Blob** store to the environments you want to deploy. Vercel supplies the storage credentials. Set `VERIPIXEL_ACCESS_PASSWORD` to a strong password in the same environments.
-3. Deploy the latest commit, then click **Sign in to VeriPixel**. Use `veripixel` as the username and the password you set. Run a sample analysis and download its PDF from **Reports**.
+2. In the project's **Storage** tab, create and connect a **private Blob** store to the environments you want to deploy. Vercel supplies the storage credentials.
+3. Deploy the latest commit. Open the site, run a sample analysis and download its PDF from **Reports**.
 
-The dashboard loads while storage setup is pending. Uploads are limited to 4 MiB per image and 4.4 MB per request. The hosted benchmark page shows a recorded run. Start new benchmark runs in the local app. The function downloads the pinned AI weights on first use. Anyone with the password can access and delete cases in the shared workspace.
+The dashboard loads while storage setup is pending. Uploads are limited to 4 MiB per image and 4.4 MB per request. The hosted benchmark page shows a recorded run. Start new benchmark runs in the local app. The function downloads the pinned AI weights on first use. The site saves new cases in a workspace tied to the browser cookie. Use the same browser and site address to reopen them. Previous password-protected cases stay in private storage.
 
 ## A reproducible demonstration
 

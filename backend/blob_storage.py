@@ -12,10 +12,12 @@ from .storage import history_entry
 class BlobStore:
     prefix = "veripixel/v1/"
 
-    def __init__(self, sdk=None):
+    def __init__(self, sdk=None, *, workspace=None):
         if sdk is None:
             from vercel.blob import sync as sdk
         self.sdk = sdk
+        if workspace is not None:
+            self.prefix = f"veripixel/v2/workspaces/{workspace}/"
 
     def _read(self, name):
         try:

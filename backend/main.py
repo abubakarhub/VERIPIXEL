@@ -1,18 +1,19 @@
 """Run with python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000."""
 import base64
 import json
-from binascii import Error as Base64Error
 from contextlib import asynccontextmanager
-from hmac import compare_digest
+from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
+import re
+from secrets import token_hex
 from threading import BoundedSemaphore
 from typing import Annotated, Literal
 
-from fastapi import FastAPI, File, Form, HTTPException, Response, UploadFile
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, Response, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from PIL import Image
 from starlette.formparsers import MultiPartException
@@ -76,45 +77,13 @@ class LocalRequests:
             await error(scope, receive, send)
 
 
-class HostedAccess:
-    def __init__(self, app, password):
-        self.app = app
-        self.credentials = b"veripixel:" + password.encode("utf-8")
-
-    async def __call__(self, scope, receive, send):
-        if scope["type"] != "http" or not scope["path"].startswith("/api/"):
-            return await self.app(scope, receive, send)
-        scheme, _, value = dict(scope["headers"]).get(b"authorization", b"").partition(b" ")
-        try:
-            supplied = base64.b64decode(value, validate=True) if scheme.lower() == b"basic" else b""
-        except Base64Error:
-            supplied = b""
-        if not compare_digest(supplied, self.credentials):
-            response = JSONResponse({"detail": "Sign in to VeriPixel to access the API."}, 401, headers={
-                "WWW-Authenticate": 'Basic realm="VeriPixel", charset="UTF-8"',
-                "Cache-Control": "private, no-store",
-            })
-            return await response(scope, receive, send)
-
-        async def prevent_cache(message):
-            if message["type"] == "http.response.start":
-                headers = [(key, value) for key, value in message["headers"] if key != b"cache-control"]
-                message = {**message, "headers": [*headers, (b"cache-control", b"private, no-store")]}
-            await send(message)
-
-        await self.app(scope, receive, prevent_cache)
-
-
-def create_app(settings: Settings | None = None):
+def create_app(settings: Settings | None = None, *, blob_store_factory=BlobStore):
     config = settings or Settings()
     capacity = BoundedSemaphore(1)
-    hosted_ready = bool(config.access_password and config.blob_configured)
 
     @asynccontextmanager
     async def lifespan(app):
         if config.serverless:
-            if hosted_ready:
-                app.state.store = BlobStore()
             yield
             return
         app.state.store = Store(config.data_dir)
@@ -125,25 +94,43 @@ def create_app(settings: Settings | None = None):
 
     app = FastAPI(title="VeriPixel", version=VERSION, lifespan=lifespan)
     app.add_middleware(LocalRequests, settings=config)
-    if config.access_password:
-        app.add_middleware(HostedAccess, password=config.access_password)
     app.add_middleware(CORSMiddleware, allow_origins=list(config.origins), allow_methods=["GET", "POST", "DELETE"],
                        allow_headers=["Content-Type"])
 
-    if config.serverless and not hosted_ready:
+    if config.serverless:
         @app.middleware("http")
-        async def storage_setup(request, call_next):
-            if request.url.path.startswith("/api/"):
-                return JSONResponse({"detail": "Connect private Vercel Blob and set VERIPIXEL_ACCESS_PASSWORD."}, 503,
-                                    headers={"X-VeriPixel-Backend": "unconfigured", "Cache-Control": "no-store"})
-            return await call_next(request)
+        async def hosted_api(request, call_next):
+            if not request.url.path.startswith("/api/"):
+                return await call_next(request)
+            if config.blob_configured:
+                response = await call_next(request)
+            else:
+                response = JSONResponse({"detail": "Connect private Vercel Blob and redeploy."}, 503,
+                                        headers={"X-VeriPixel-Backend": "unconfigured"})
+            response.headers["Cache-Control"] = "private, no-store"
+            return response
 
-    if config.serverless and hosted_ready:
-        from vercel.blob.errors import BlobError
+        if config.blob_configured and blob_store_factory is BlobStore:
+            from vercel.blob.errors import BlobError
 
-        @app.exception_handler(BlobError)
-        async def blob_unavailable(_, __):
-            return JSONResponse({"detail": "Case storage is temporarily unavailable."}, 503)
+            @app.exception_handler(BlobError)
+            async def blob_unavailable(_, __):
+                return JSONResponse({"detail": "Case storage is temporarily unavailable."}, 503)
+
+    def case_store(request: Request, response: Response):
+        if not config.serverless:
+            return app.state.store
+        cookie_name = "__Host-veripixel-workspace"
+        token = request.cookies.get(cookie_name, "")
+        if not re.fullmatch("[0-9a-f]{64}", token):
+            if request.method != "POST" or request.url.path not in {"/api/analyze", "/api/simulate"}:
+                return blob_store_factory(workspace="unassigned")
+            token = token_hex(32)
+            response.set_cookie(cookie_name, token, max_age=365 * 24 * 60 * 60,
+                                path="/", secure=True, httponly=True, samesite="lax")
+        return blob_store_factory(workspace=sha256(token.encode("ascii")).hexdigest())
+
+    CaseStore = Annotated[Store | BlobStore, Depends(case_store)]
 
     def binary_response(content, media_type, headers):
         if config.serverless:
@@ -156,8 +143,8 @@ def create_app(settings: Settings | None = None):
         details = [" ".join(str(x) for x in e["loc"][1:]) + " " + e["msg"] for e in exc.errors()]
         return JSONResponse({"detail": ". ".join(details)}, 422)
 
-    def require_case(case_id):
-        analysis = app.state.store.get(case_id)
+    def require_case(store, case_id):
+        analysis = store.get(case_id)
         if not analysis:
             raise HTTPException(404, "Analysis not found.")
         return analysis
@@ -170,10 +157,6 @@ def create_app(settings: Settings | None = None):
     @app.get("/healthz", include_in_schema=False)
     def health_probe():
         return {"status": "ok"}
-
-    @app.get("/api/sign-in", include_in_schema=False)
-    def sign_in():
-        return RedirectResponse("/", status_code=303)
 
     @app.get("/api/samples")
     def samples():
@@ -199,7 +182,7 @@ def create_app(settings: Settings | None = None):
         return FileResponse(ROOT / "samples" / entry.mask_filename)
 
     @app.post("/api/analyze", response_model=Analysis)
-    def analyze(file: Upload, quality: Quality = 90, block_size: Block = 32,
+    def analyze(file: Upload, store: CaseStore, quality: Quality = 90, block_size: Block = 32,
                 weights: Annotated[str | None, Form()] = None,
                 sample_id: Annotated[str | None, Form()] = None):
         with capacity:
@@ -210,36 +193,35 @@ def create_app(settings: Settings | None = None):
                 if entry is None or image.content != (ROOT / "samples" / entry.filename).read_bytes():
                     raise HTTPException(422, "The uploaded bytes do not match the selected sample.")
                 known_edit = reference(sample_id, entry)
-            case = save_case(app.state.store, image, quality, block_size, parse_weights(weights), known_edit=known_edit)
-            case["ai_training"] = training_result(app.state.store, case, image.content)
+            case = save_case(store, image, quality, block_size, parse_weights(weights), known_edit=known_edit)
+            case["ai_training"] = training_result(store, case, image.content)
             return case
 
     @app.get("/api/history", response_model=list[HistoryEntry])
-    def history():
-        return app.state.store.history()
+    def history(store: CaseStore):
+        return store.history()
 
     @app.get("/api/analysis/{case_id}", response_model=Analysis)
-    def analysis(case_id: str):
-        case = require_case(case_id)
+    def analysis(case_id: str, store: CaseStore):
+        case = require_case(store, case_id)
         origin = case.get("ai_origin") or {}
         if origin.get("status") == "verified_ai" and not origin.get("proof"):
             from .forensic.credentials import trusted_ai_creation
 
-            original = app.state.store.asset(case_id, "original")
+            original = store.asset(case_id, "original")
             if original and (proof := trusted_ai_creation(original[1], case["image_format"])):
                 case["ai_origin"] = {**origin, "proof": proof}
         if not case.get("simulation"):
-            case["ai_training"] = training_result(app.state.store, case)
+            case["ai_training"] = training_result(store, case)
         return case
 
     @app.post("/api/analysis/{case_id}/ai-training")
-    def label_ai_example(case_id: str, label: Annotated[Literal["ai", "real", "clear"], Form()]):
-        case = require_case(case_id)
+    def label_ai_example(case_id: str, store: CaseStore, label: Annotated[Literal["ai", "real", "clear"], Form()]):
+        case = require_case(store, case_id)
         if case.get("simulation"):
             raise HTTPException(422, "Label an uploaded image from the Analyze page.")
         if label == "real" and (case.get("ai_origin") or {}).get("status") == "verified_ai":
             raise HTTPException(422, "This file has a verified AI creation record.")
-        store = app.state.store
         content = None
         if label == "clear":
             store.remove_example(case["sha256"])
@@ -254,23 +236,23 @@ def create_app(settings: Settings | None = None):
         return training_result(store, case, content)
 
     @app.get("/api/analysis/{case_id}/assets/{name}")
-    def asset(case_id: str, name: str):
-        data = app.state.store.asset(case_id, name)
+    def asset(case_id: str, name: str, store: CaseStore):
+        data = store.asset(case_id, name)
         if not data:
             raise HTTPException(404, "Evidence asset not found.")
         return binary_response(data[1], data[0], {"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff"})
 
     @app.delete("/api/analysis/{case_id}", status_code=204)
-    def delete(case_id: str):
-        if not app.state.store.delete(case_id):
+    def delete(case_id: str, store: CaseStore):
+        if not store.delete(case_id):
             raise HTTPException(404, "Analysis not found.")
         return Response(status_code=204)
 
     @app.get("/api/analysis/{case_id}/metadata")
-    def stored_metadata(case_id: str, reveal_gps: bool = False):
+    def stored_metadata(case_id: str, store: CaseStore, reveal_gps: bool = False):
         if not reveal_gps:
-            return require_case(case_id)["metadata"]
-        data = app.state.store.asset(case_id, "original")
+            return require_case(store, case_id)["metadata"]
+        data = store.asset(case_id, "original")
         if not data:
             raise HTTPException(404, "Analysis not found.")
         with Image.open(BytesIO(data[1])) as image:
@@ -300,8 +282,8 @@ def create_app(settings: Settings | None = None):
         app.add_api_route(f"/api/{path}", detector_endpoint(names), methods=["POST"], name=f"measure_{path}")
 
     @app.get("/api/report/{case_id}")
-    def report(case_id: str):
-        snapshot = app.state.store.report_snapshot(case_id)
+    def report(case_id: str, store: CaseStore):
+        snapshot = store.report_snapshot(case_id)
         if snapshot is None:
             raise HTTPException(404, "Analysis not found.")
         case, assets = snapshot
@@ -310,7 +292,7 @@ def create_app(settings: Settings | None = None):
             "Content-Disposition": f'attachment; filename="VeriPixel-{case_id[:12]}.pdf"', "Cache-Control": "no-store"})
 
     @app.post("/api/simulate", response_model=SimulationResult)
-    def simulation(file: Upload, mode: Annotated[Literal["copy_move", "copy-move", "splice", "brightness"], Form()] = "copy_move",
+    def simulation(file: Upload, store: CaseStore, mode: Annotated[Literal["copy_move", "copy-move", "splice", "brightness"], Form()] = "copy_move",
                    x: Annotated[int | None, Form(ge=0)] = None, y: Annotated[int | None, Form(ge=0)] = None,
                    w: Annotated[int | None, Form(gt=0)] = None, h: Annotated[int | None, Form(gt=0)] = None,
                    dest_x: Annotated[int | None, Form(ge=0)] = None, dest_y: Annotated[int | None, Form(ge=0)] = None,
@@ -331,7 +313,7 @@ def create_app(settings: Settings | None = None):
             except ValueError as exc:
                 raise HTTPException(422, str(exc)) from exc
             generated = decode(edit.encoded, "simulated-" + Path(base.name).stem + (".jpg" if quality else ".png"), config)
-            case = save_case(app.state.store, generated, simulation=(base, edit))
+            case = save_case(store, generated, simulation=(base, edit))
             return {"analysis": case, **case["simulation"]}
 
     @app.post("/api/benchmark", response_model=Job, status_code=202)

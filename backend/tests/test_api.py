@@ -9,7 +9,9 @@ from PIL import Image
 from pypdf import PdfReader
 
 from backend.config import ROOT, Settings
+from backend.blob_storage import BlobStore
 from backend.main import create_app
+from backend.tests.test_blob_storage import MemoryBlob
 
 
 @pytest.fixture
@@ -22,28 +24,37 @@ def upload(name="rocket.jpg"):
     return {"file": (name, (ROOT / "samples/rocket.jpg").read_bytes(), "application/octet-stream")}
 
 
-def test_hosted_access_and_report_survives_restart(tmp_path, monkeypatch):
+def test_hosted_report_survives_restart_and_is_private_to_the_browser(tmp_path):
     origin = "https://veripixel-demo.vercel.app"
-    monkeypatch.setenv("VERIPIXEL_ORIGINS", origin)
-    config = Settings(data_dir=tmp_path, access_password="demo-password", require_auth=True)
-    auth = ("veripixel", "demo-password")
-    with TestClient(create_app(config)) as http:
+    config = Settings(data_dir=tmp_path, serverless=True, blob_configured=True)
+    sdk = MemoryBlob()
+
+    def hosted_app():
+        return create_app(config, blob_store_factory=lambda workspace: BlobStore(sdk, workspace=workspace))
+
+    with TestClient(hosted_app(), base_url=origin) as http:
         assert http.get("/healthz").is_success
-        denied = http.get("/api/history")
-        assert denied.status_code == 401
-        assert denied.headers["www-authenticate"].startswith("Basic")
-        assert http.get("/api/sign-in", auth=auth, follow_redirects=False).headers["location"] == "/"
-        assert http.post("/api/analyze", auth=auth, headers={"Origin": "https://other.example"},
+        assert http.get("/api/health").is_success
+        assert http.get("/api/history").json() == []
+        assert not http.cookies
+        assert http.post("/api/analyze", headers={"Origin": "https://other.example"},
                          files=upload()).status_code == 403
-        created = http.post("/api/analyze", auth=auth, headers={"Origin": origin}, files=upload())
+        created = http.post("/api/analyze", headers={"Origin": origin}, files=upload())
         assert created.is_success, created.text
         case_id = created.json()["id"]
-    with TestClient(create_app(config)) as http:
-        assert http.get(f"/api/report/{case_id}").status_code == 401
-        assert http.get("/api/history", auth=auth).json()[0]["id"] == case_id
-        report = http.get(f"/api/report/{case_id}", auth=auth)
+        cookies = dict(http.cookies)
+        assert "__Host-veripixel-workspace" in cookies
+        assert "HttpOnly" in created.headers["set-cookie"]
+        assert "Secure" in created.headers["set-cookie"]
+    with TestClient(hosted_app(), base_url=origin, cookies=cookies) as http:
+        assert http.get("/api/history").json()[0]["id"] == case_id
+        report = http.get(f"/api/report/{case_id}")
         assert report.content.startswith(b"%PDF-")
         assert report.headers["cache-control"] == "private, no-store"
+    with TestClient(hosted_app(), base_url=origin) as visitor:
+        assert visitor.get("/api/history").json() == []
+        assert visitor.get(f"/api/report/{case_id}").status_code == 404
+        assert visitor.delete(f"/api/analysis/{case_id}").status_code == 404
 
 
 def test_ai_training_label_recognizes_reexport_and_can_be_removed(client):
