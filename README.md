@@ -35,14 +35,14 @@ Vite serves the development dashboard at **http://127.0.0.1:5173** and proxies A
 
 ## Deploy with Vercel and Render
 
-Vercel builds the Vite frontend from the repository root. Render runs the FastAPI service in a single Docker container, with a persistent disk for SQLite, uploaded images, evidence and benchmark files. The Docker build installs the two checksum-verified AI model files. Render's disk requires a paid service plan.
+Vercel builds the Vite frontend from the repository root. Render runs the FastAPI service in a single Docker container on the **free plan**. The Docker build installs the two checksum-verified AI model files. The free plan has no persistent disk, so saved cases, reports and benchmark files are wiped whenever the service restarts or redeploys, and the service sleeps after about 15 idle minutes (the first request afterwards can take up to a minute). To keep cases, switch `render.yaml` to `plan: standard`, add a disk mounted at `/var/data` and set `VERIPIXEL_DATA_DIR` to `/var/data`.
 
-1. In Vercel, import the GitHub repo and choose a project name and domain. Keep **Root Directory** at the repository root and leave the build, install and output overrides disabled. You can deploy the dashboard immediately. Analysis and reports become available after connecting the backend in step 3.
+1. In Vercel, import the GitHub repo and choose a project name and domain. Keep **Root Directory** at the repository root and leave the build, install and output overrides disabled. You can deploy the dashboard immediately. Analysis and reports become available after connecting the backend in step 3. Then open **Settings → Deployment Protection** and set **Vercel Authentication** to **Disabled**. Otherwise visitors see a Vercel login page instead of the site.
 2. In Render, create a **Blueprint** from the same repo. Set `VERIPIXEL_ORIGINS` to the final Vercel origin, for example `https://your-project.vercel.app`. Separate additional trusted Vercel or custom domains with commas. Render generates `VERIPIXEL_ACCESS_PASSWORD` in the service's environment settings. Wait for the service to become healthy.
 3. In Vercel, add `VERIPIXEL_BACKEND_URL` under **Environment Variables**. Use the Render HTTPS origin, for example `https://your-service.onrender.com`. Set it in every environment you intend to connect. Vercel reads the variable during the build and generates the `/api/*` rewrite. Redeploy after changing the URL.
 4. Open the Vercel URL and click **Sign in to VeriPixel**. Enter `veripixel` as the username and the Render-generated password. Analyze a sample, open **Reports**, then reopen the saved case and download its PDF.
 
-Anyone with the password can see and delete cases in this deployment. Share it only with people who should have access to the same workspace. Keep the Render disk attached at `/var/data` to retain cases across restarts and deploys.
+Anyone with the password can see and delete cases in this deployment. Share it only with people who should have access to the same workspace. On the free plan, download any PDF you want to keep. Cases do not survive a restart.
 
 ## A reproducible demonstration
 
