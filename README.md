@@ -33,6 +33,17 @@ npm.cmd --prefix frontend run dev
 
 Vite serves the development dashboard at **http://127.0.0.1:5173** and proxies API calls to port 8000.
 
+## Deploy with Vercel and Render
+
+Vercel builds the Vite frontend from the repository root. Render runs the FastAPI service in a single Docker container, with a persistent disk for SQLite, uploaded images, evidence and benchmark files. The Docker build installs the two checksum-verified AI model files. Render's disk requires a paid service plan.
+
+1. In Vercel, import the GitHub repo and choose a project name and domain. Keep **Root Directory** at the repository root and leave the build, install and output overrides disabled. The first deployment needs the backend URL from step 2.
+2. In Render, create a **Blueprint** from the same repo. Set `VERIPIXEL_ORIGINS` to the final Vercel origin, for example `https://your-project.vercel.app`. Separate additional trusted Vercel or custom domains with commas. Render generates `VERIPIXEL_ACCESS_PASSWORD` in the service's environment settings. Wait for the service to become healthy.
+3. Set `VERIPIXEL_BACKEND_URL` in Vercel to the Render HTTPS origin, for example `https://your-service.onrender.com`. Set it in every environment you intend to deploy. Deploy or redeploy for the rewrite to take effect.
+4. Open the Vercel URL and click **Sign in to VeriPixel**. Enter `veripixel` as the username and the Render-generated password. Analyze a sample, open **Reports**, then reopen the saved case and download its PDF.
+
+Anyone with the password can see and delete cases in this deployment. Share it only with people who should have access to the same workspace. Keep the Render disk attached at `/var/data` to retain cases across restarts and deploys.
+
 ## A reproducible demonstration
 
 1. Open **Analyze Image** and select a bundled sample or a local JPEG/PNG. Run the analysis and compare the original with the ELA residual, copy-move supports, noise map, DCT map and fused overlay.

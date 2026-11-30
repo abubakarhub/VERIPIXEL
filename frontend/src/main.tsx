@@ -2,7 +2,7 @@ import { lazy, StrictMode, Suspense, useCallback, useEffect, useRef, useState } 
 import { createRoot } from "react-dom/client";
 import { ChevronRight, Menu, Moon, PanelLeft, Sun, X } from "lucide-react";
 import Navigation from "./components/Navigation";
-import { getJson } from "./api";
+import { getJson, parseJson } from "./api";
 import { routeFromLocation, routes, type Route } from "./navigation";
 import type { Analysis, HistoryEntry, Sample } from "./types";
 import Overview from "./pages/Overview";
@@ -28,6 +28,7 @@ function App() {
   const [generation, setGeneration] = useState(0);
   const [loading, setLoading] = useState(true);
   const [healthy, setHealthy] = useState<boolean|null>(null);
+  const [needsSignIn, setNeedsSignIn] = useState(false);
   const [error, setError] = useState("");
   const [caseError, setCaseError] = useState("");
   const [refresh, setRefresh] = useState(0);
@@ -57,7 +58,11 @@ function App() {
   useEffect(()=>{
     const abort=new AbortController();
     getJson<Sample[]>("/api/samples",abort.signal).then(setSamples).catch(()=>{});
-    getJson<{status:string}>("/api/health",abort.signal).then(v=>setHealthy(v.status==="ok"))
+    fetch("/api/health",{signal:abort.signal,cache:"no-store"}).then(async response=>{
+      setNeedsSignIn(response.status===401);
+      const health=await parseJson<{status:string}>(response);
+      setHealthy(health.status==="ok");
+    })
       .catch(()=>{if(!abort.signal.aborted)setHealthy(false);});
     return ()=>abort.abort();
   },[refresh]);
@@ -107,7 +112,9 @@ function App() {
     <div className="vp-shell"><header className="vp-topbar">
       <button className="vp-mobile-menu vp-icon-button" aria-label="Open navigation" onClick={()=>setDrawer(true)}><Menu size={20}/></button>
       <div className="vp-crumb"><PanelLeft size={16}/><span>Workspace</span><ChevronRight size={13}/><strong>{routes[route]}</strong></div>
-      <div className="vp-top-actions"><span className={`vp-online ${healthy===false?"offline":""}`} role="status"><i/>{healthy===null?"Connecting":healthy?"Engine online":"Engine offline"}</span>
+      <div className="vp-top-actions">{needsSignIn
+        ? <a className="vp-online" href="/api/sign-in">Sign in to VeriPixel</a>
+        : <span className={`vp-online ${healthy===false?"offline":""}`} role="status"><i/>{healthy===null?"Connecting":healthy?"Engine online":"Engine offline"}</span>}
         <button className="vp-icon-button" aria-label={`Switch to ${theme==="dark"?"light":"dark"} theme`} title="Switch theme" onClick={()=>setTheme(theme==="dark"?"light":"dark")}>{theme==="dark"?<Sun size={17}/>:<Moon size={17}/>}</button></div>
     </header>
     <main id="main-workarea" className="vp-content" tabIndex={-1}>

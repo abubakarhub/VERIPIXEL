@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: veripixel-api
+    runtime: docker
+    plan: standard
+    healthCheckPath: /healthz
+    disk:
+      name: veripixel-cases
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: VERIPIXEL_DATA_DIR
+        value: /var/data
+      - key: VERIPIXEL_REQUIRE_AUTH
+        value: "1"
+      - key: VERIPIXEL_ACCESS_PASSWORD
+        generateValue: true
+      - key: VERIPIXEL_ORIGINS
+        sync: false

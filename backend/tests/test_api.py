@@ -22,6 +22,30 @@ def upload(name="rocket.jpg"):
     return {"file": (name, (ROOT / "samples/rocket.jpg").read_bytes(), "application/octet-stream")}
 
 
+def test_hosted_access_and_report_survives_restart(tmp_path, monkeypatch):
+    origin = "https://veripixel-demo.vercel.app"
+    monkeypatch.setenv("VERIPIXEL_ORIGINS", origin)
+    config = Settings(data_dir=tmp_path, access_password="demo-password", require_auth=True)
+    auth = ("veripixel", "demo-password")
+    with TestClient(create_app(config)) as http:
+        assert http.get("/healthz").is_success
+        denied = http.get("/api/history")
+        assert denied.status_code == 401
+        assert denied.headers["www-authenticate"].startswith("Basic")
+        assert http.get("/api/sign-in", auth=auth, follow_redirects=False).headers["location"] == "/"
+        assert http.post("/api/analyze", auth=auth, headers={"Origin": "https://other.example"},
+                         files=upload()).status_code == 403
+        created = http.post("/api/analyze", auth=auth, headers={"Origin": origin}, files=upload())
+        assert created.is_success, created.text
+        case_id = created.json()["id"]
+    with TestClient(create_app(config)) as http:
+        assert http.get(f"/api/report/{case_id}").status_code == 401
+        assert http.get("/api/history", auth=auth).json()[0]["id"] == case_id
+        report = http.get(f"/api/report/{case_id}", auth=auth)
+        assert report.content.startswith(b"%PDF-")
+        assert report.headers["cache-control"] == "private, no-store"
+
+
 def test_ai_training_label_recognizes_reexport_and_can_be_removed(client):
     original = client.post("/api/analyze", files=upload()).json()
     assert original["ai_training"] == {"label": None, "match": None}

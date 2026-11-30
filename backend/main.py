@@ -1,6 +1,8 @@
 """Run with python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000."""
 import base64
+from binascii import Error as Base64Error
 from contextlib import asynccontextmanager
+from hmac import compare_digest
 from io import BytesIO
 from pathlib import Path
 from threading import BoundedSemaphore
@@ -9,7 +11,7 @@ from typing import Annotated, Literal
 from fastapi import FastAPI, File, Form, HTTPException, Response, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from PIL import Image
 from starlette.formparsers import MultiPartException
@@ -43,7 +45,7 @@ class LocalRequests:
         origin = headers.get(b"origin")
         allowed = self.settings.origins
         if origin and origin.decode("latin1") not in allowed:
-            return await JSONResponse({"detail": "Use the local VeriPixel dashboard."}, 403)(scope, receive, send)
+            return await JSONResponse({"detail": "Use an approved VeriPixel dashboard."}, 403)(scope, receive, send)
         limit = self.settings.max_bytes * (2 if scope["path"] == "/api/simulate" else 1) + 128 * 1024
         declared = headers.get(b"content-length", b"")
         error = JSONResponse({"detail": "Upload exceeds the configured request limit."}, 413)
@@ -68,6 +70,35 @@ class LocalRequests:
             await error(scope, receive, send)
 
 
+class HostedAccess:
+    def __init__(self, app, password):
+        self.app = app
+        self.credentials = b"veripixel:" + password.encode("utf-8")
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http" or not scope["path"].startswith("/api/"):
+            return await self.app(scope, receive, send)
+        scheme, _, value = dict(scope["headers"]).get(b"authorization", b"").partition(b" ")
+        try:
+            supplied = base64.b64decode(value, validate=True) if scheme.lower() == b"basic" else b""
+        except Base64Error:
+            supplied = b""
+        if not compare_digest(supplied, self.credentials):
+            response = JSONResponse({"detail": "Sign in to VeriPixel to access the API."}, 401, headers={
+                "WWW-Authenticate": 'Basic realm="VeriPixel", charset="UTF-8"',
+                "Cache-Control": "private, no-store",
+            })
+            return await response(scope, receive, send)
+
+        async def prevent_cache(message):
+            if message["type"] == "http.response.start":
+                headers = [(key, value) for key, value in message["headers"] if key != b"cache-control"]
+                message = {**message, "headers": [*headers, (b"cache-control", b"private, no-store")]}
+            await send(message)
+
+        await self.app(scope, receive, prevent_cache)
+
+
 def create_app(settings: Settings | None = None):
     config = settings or Settings()
     capacity = BoundedSemaphore(1)
@@ -82,6 +113,8 @@ def create_app(settings: Settings | None = None):
 
     app = FastAPI(title="VeriPixel", version=VERSION, lifespan=lifespan)
     app.add_middleware(LocalRequests, settings=config)
+    if config.access_password:
+        app.add_middleware(HostedAccess, password=config.access_password)
     app.add_middleware(CORSMiddleware, allow_origins=list(config.origins), allow_methods=["GET", "POST", "DELETE"],
                        allow_headers=["Content-Type"])
 
@@ -100,6 +133,14 @@ def create_app(settings: Settings | None = None):
     def health():
         return {"status": "ok", "version": VERSION, "limits": {
             "max_bytes": config.max_bytes, "max_pixels": config.max_pixels, "max_side": config.max_side}}
+
+    @app.get("/healthz", include_in_schema=False)
+    def health_probe():
+        return {"status": "ok"}
+
+    @app.get("/api/sign-in", include_in_schema=False)
+    def sign_in():
+        return RedirectResponse("/", status_code=303)
 
     @app.get("/api/samples")
     def samples():
