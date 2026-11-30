@@ -29,6 +29,7 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [healthy, setHealthy] = useState<boolean|null>(null);
   const [needsSignIn, setNeedsSignIn] = useState(false);
+  const [backendUnconfigured, setBackendUnconfigured] = useState(false);
   const [error, setError] = useState("");
   const [caseError, setCaseError] = useState("");
   const [refresh, setRefresh] = useState(0);
@@ -59,6 +60,7 @@ function App() {
     const abort=new AbortController();
     getJson<Sample[]>("/api/samples",abort.signal).then(setSamples).catch(()=>{});
     fetch("/api/health",{signal:abort.signal,cache:"no-store"}).then(async response=>{
+      setBackendUnconfigured(response.headers.get("X-VeriPixel-Backend")==="unconfigured");
       setNeedsSignIn(response.status===401);
       const health=await parseJson<{status:string}>(response);
       setHealthy(health.status==="ok");
@@ -114,10 +116,11 @@ function App() {
       <div className="vp-crumb"><PanelLeft size={16}/><span>Workspace</span><ChevronRight size={13}/><strong>{routes[route]}</strong></div>
       <div className="vp-top-actions">{needsSignIn
         ? <a className="vp-online" href="/api/sign-in">Sign in to VeriPixel</a>
-        : <span className={`vp-online ${healthy===false?"offline":""}`} role="status"><i/>{healthy===null?"Connecting":healthy?"Engine online":"Engine offline"}</span>}
+        : <span className={`vp-online ${healthy===false?"offline":""}`} role="status"><i/>{backendUnconfigured?"Backend setup required":healthy===null?"Connecting":healthy?"Engine online":"Engine offline"}</span>}
         <button className="vp-icon-button" aria-label={`Switch to ${theme==="dark"?"light":"dark"} theme`} title="Switch theme" onClick={()=>setTheme(theme==="dark"?"light":"dark")}>{theme==="dark"?<Sun size={17}/>:<Moon size={17}/>}</button></div>
     </header>
     <main id="main-workarea" className="vp-content" tabIndex={-1}>
+      {backendUnconfigured && <div className="vp-alert" role="status">Image analysis and reports require a FastAPI backend. Set VERIPIXEL_BACKEND_URL in Vercel and redeploy.</div>}
       {caseError && <div className="vp-alert" role="alert">{caseError}<button aria-label="Dismiss message" onClick={()=>setCaseError("")}><X size={16}/></button></div>}
       <Suspense fallback={<p role="status">Opening workspace…</p>}>
       <motion.div key={route} className="vp-page" initial={reduceMotion ? false : {opacity:0,y:7}}
