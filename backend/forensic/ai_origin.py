@@ -3,6 +3,8 @@
 from functools import lru_cache
 from io import BytesIO
 import logging
+import os
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageOps
@@ -13,7 +15,9 @@ from .credentials import trusted_ai_creation
 from . import starter_head
 
 
-MODEL_PATH = ROOT / "data" / "models" / "metaproof-v3.onnx"
+HOSTED = os.getenv("VERCEL") == "1"
+MODEL_DIR = Path("/tmp/veripixel-models") if HOSTED else ROOT / "data" / "models"
+MODEL_PATH = MODEL_DIR / "metaproof-v3.onnx"
 VIT_PATH = MODEL_PATH.with_name("gpttrace-vit.onnx")
 MODEL_NAME = "MetaProof v3"
 VIT_NAME = "GPTTrace ViT-S"
@@ -136,6 +140,9 @@ def assess(content):
         if proof := trusted_ai_creation(content, source.format):
             return {"model": "C2PA Content Credentials", "score": None, "status": "verified_ai",
                     "message": "A trusted, signed record says this image was created by AI.", "proof": proof}
+        if HOSTED and (not VIT_PATH.is_file() or not MODEL_PATH.is_file()):
+            from .hosted_models import ensure_models
+            ensure_models(MODEL_DIR)
         use_vit = VIT_PATH.is_file()
         result = {"model": VIT_NAME if use_vit else MODEL_NAME, "score": None, "status": "unavailable"}
         if not use_vit and not MODEL_PATH.is_file():

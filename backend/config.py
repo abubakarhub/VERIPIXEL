@@ -18,15 +18,23 @@ def allowed_origins() -> tuple[str, ...]:
     return LOCAL_ORIGINS + tuple(origin.strip().rstrip("/") for origin in deployed.split(",") if origin.strip())
 
 
+def image_byte_limit() -> int:
+    default = 4 * 1024 * 1024 if os.getenv("VERCEL") == "1" else 16 * 1024 * 1024
+    return int(os.getenv("VERIPIXEL_MAX_BYTES", default))
+
+
 @dataclass(frozen=True)
 class Settings:
     data_dir: Path = field(default_factory=lambda: Path(os.getenv("VERIPIXEL_DATA_DIR", ROOT / "data")).resolve())
-    max_bytes: int = field(default_factory=lambda: int(os.getenv("VERIPIXEL_MAX_BYTES", 16 * 1024 * 1024)))
+    max_bytes: int = field(default_factory=image_byte_limit)
     max_pixels: int = field(default_factory=lambda: int(os.getenv("VERIPIXEL_MAX_PIXELS", 4_000_000)))
     max_side: int = field(default_factory=lambda: int(os.getenv("VERIPIXEL_MAX_SIDE", 4096)))
     origins: tuple[str, ...] = field(default_factory=allowed_origins)
     access_password: str = field(default_factory=lambda: os.getenv("VERIPIXEL_ACCESS_PASSWORD", ""), repr=False)
     require_auth: bool = field(default_factory=lambda: os.getenv("VERIPIXEL_REQUIRE_AUTH") == "1")
+    serverless: bool = field(default_factory=lambda: os.getenv("VERCEL") == "1")
+    blob_configured: bool = field(default_factory=lambda: bool(
+        os.getenv("BLOB_READ_WRITE_TOKEN") or os.getenv("BLOB_STORE_ID")))
 
     def __post_init__(self):
         if min(self.max_bytes, self.max_pixels, self.max_side) < 1:

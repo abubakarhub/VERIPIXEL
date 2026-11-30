@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "vite",
-  "installCommand": "npm ci --prefix frontend",
-  "buildCommand": "npm run build --prefix frontend && node scripts/build-vercel.mjs"
+  "framework": "fastapi",
+  "buildCommand": "npm ci --prefix frontend && npm run build --prefix frontend",
+  "functions": {
+    "app.py": {
+      "excludeFiles": "{frontend/node_modules/**,node_modules/**,frontend/src/**,backend/tests/**,docs/**,tmp/**,output/**,datasets/**,data/**}"
+    }
+  }
 }

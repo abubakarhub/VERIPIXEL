@@ -120,7 +120,7 @@ function App() {
         <button className="vp-icon-button" aria-label={`Switch to ${theme==="dark"?"light":"dark"} theme`} title="Switch theme" onClick={()=>setTheme(theme==="dark"?"light":"dark")}>{theme==="dark"?<Sun size={17}/>:<Moon size={17}/>}</button></div>
     </header>
     <main id="main-workarea" className="vp-content" tabIndex={-1}>
-      {backendUnconfigured && <div className="vp-alert" role="status">Image analysis and reports require a FastAPI backend. Set VERIPIXEL_BACKEND_URL in Vercel and redeploy.</div>}
+      {backendUnconfigured && <div className="vp-alert" role="status">Connect a private Vercel Blob store, set VERIPIXEL_ACCESS_PASSWORD and redeploy to enable image analysis and reports.</div>}
       {caseError && <div className="vp-alert" role="alert">{caseError}<button aria-label="Dismiss message" onClick={()=>setCaseError("")}><X size={16}/></button></div>}
       <Suspense fallback={<p role="status">Opening workspace…</p>}>
       <motion.div key={route} className="vp-page" initial={reduceMotion ? false : {opacity:0,y:7}}

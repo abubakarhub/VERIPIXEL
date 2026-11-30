@@ -1,8 +1,0 @@
-*
-!requirements.txt
-!backend/
-!backend/**
-!samples/
-!samples/**
-**/__pycache__/
-**/*.pyc

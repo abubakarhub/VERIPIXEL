@@ -5,6 +5,13 @@ from contextlib import contextmanager
 from pathlib import Path
 
 
+def history_entry(analysis):
+    history = {k: analysis[k] for k in ("id", "filename", "created_at", "width", "height", "elapsed_ms")}
+    history.update(score=analysis["fusion"]["score"], status=analysis["fusion"]["status"],
+                   thumbnail_url=f"/api/analysis/{analysis['id']}/assets/thumbnail")
+    return history
+
+
 class Store:
     def __init__(self, directory: Path):
         directory.mkdir(parents=True, exist_ok=True)
@@ -42,9 +49,7 @@ class Store:
             db.close()
 
     def save(self, analysis, assets):
-        history = {k: analysis[k] for k in ("id", "filename", "created_at", "width", "height", "elapsed_ms")}
-        history.update(score=analysis["fusion"]["score"], status=analysis["fusion"]["status"],
-                       thumbnail_url=f"/api/analysis/{analysis['id']}/assets/thumbnail")
+        history = history_entry(analysis)
         with self.connection() as db:
             db.execute("INSERT INTO analyses VALUES (?,?,?,?)", (
                 analysis["id"], analysis["created_at"], json.dumps(analysis, allow_nan=False), json.dumps(history)))

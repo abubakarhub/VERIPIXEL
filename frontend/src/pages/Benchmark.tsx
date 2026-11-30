@@ -53,6 +53,7 @@ export default function Benchmark() {
     return ()=>abort.abort();
   },[reload]);
   const active = job?.status === "queued" || job?.status === "running";
+  const recorded = job?.id === "published-quick";
   useEffect(()=>{
     if (!active || !job) return;
     const abort = new AbortController();
@@ -103,9 +104,9 @@ export default function Benchmark() {
         <label className="grid gap-1.5 text-sm">Seed<input className={control+" w-32"} type="number" required min={0} max={2147483647}
           value={Number.isFinite(seed)?seed:""} onChange={e=>setSeed(e.target.valueAsNumber)}/></label>
         <label className="flex items-center gap-2 pb-2 text-sm"><input type="checkbox" checked={train} onChange={e=>setTrain(e.target.checked)}/> Train fusion models</label>
-        <button type="submit" className={action+" ml-auto"} disabled={active || starting || loading}>
+        <button type="submit" className={action+" ml-auto"} disabled={recorded || active || starting || loading}>
           {active || starting ? <LoaderCircle size={16} className="animate-spin"/> : <Play size={16}/>}
-          {active ? "Running experiment" : starting ? "Starting…" : "Run benchmark"}</button>
+          {recorded ? "Recorded benchmark" : active ? "Running experiment" : starting ? "Starting…" : "Run benchmark"}</button>
       </div>
       <p className="mt-4 text-sm opacity-70">{profile==="quick" ? "Twelve scene families include clean controls, repeated textures, copy-move edits and splices." :
         "The full sweep crosses two resolutions with four JPEG qualities, four rotations and four manipulated areas. You can continue using the dashboard during the run."}</p>

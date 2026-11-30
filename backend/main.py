@@ -1,5 +1,6 @@
 """Run with python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000."""
 import base64
+import json
 from binascii import Error as Base64Error
 from contextlib import asynccontextmanager
 from hmac import compare_digest
@@ -11,12 +12,13 @@ from typing import Annotated, Literal
 from fastapi import FastAPI, File, Form, HTTPException, Response, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from PIL import Image
 from starlette.formparsers import MultiPartException
 
 from .config import ROOT, VERSION, Settings
+from .blob_storage import BlobStore
 from .experiments.simulator import simulate
 from .forensic.ai_examples import fingerprint, training_result
 from .forensic.metadata import extract
@@ -44,9 +46,13 @@ class LocalRequests:
         headers = dict(scope["headers"])
         origin = headers.get(b"origin")
         allowed = self.settings.origins
-        if origin and origin.decode("latin1") not in allowed:
+        host = headers.get(b"host", b"")
+        same_host = self.settings.serverless and origin == b"https://" + host
+        if origin and origin.decode("latin1") not in allowed and not same_host:
             return await JSONResponse({"detail": "Use an approved VeriPixel dashboard."}, 403)(scope, receive, send)
         limit = self.settings.max_bytes * (2 if scope["path"] == "/api/simulate" else 1) + 128 * 1024
+        if self.settings.serverless:
+            limit = min(limit, 4_400_000)
         declared = headers.get(b"content-length", b"")
         error = JSONResponse({"detail": "Upload exceeds the configured request limit."}, 413)
         if declared.isdigit() and int(declared) > limit:
@@ -102,9 +108,15 @@ class HostedAccess:
 def create_app(settings: Settings | None = None):
     config = settings or Settings()
     capacity = BoundedSemaphore(1)
+    hosted_ready = bool(config.access_password and config.blob_configured)
 
     @asynccontextmanager
     async def lifespan(app):
+        if config.serverless:
+            if hosted_ready:
+                app.state.store = BlobStore()
+            yield
+            return
         app.state.store = Store(config.data_dir)
         app.state.jobs = Benchmarks(app.state.store)
         app.state.jobs.recover()
@@ -117,6 +129,27 @@ def create_app(settings: Settings | None = None):
         app.add_middleware(HostedAccess, password=config.access_password)
     app.add_middleware(CORSMiddleware, allow_origins=list(config.origins), allow_methods=["GET", "POST", "DELETE"],
                        allow_headers=["Content-Type"])
+
+    if config.serverless and not hosted_ready:
+        @app.middleware("http")
+        async def storage_setup(request, call_next):
+            if request.url.path.startswith("/api/"):
+                return JSONResponse({"detail": "Connect private Vercel Blob and set VERIPIXEL_ACCESS_PASSWORD."}, 503,
+                                    headers={"X-VeriPixel-Backend": "unconfigured", "Cache-Control": "no-store"})
+            return await call_next(request)
+
+    if config.serverless and hosted_ready:
+        from vercel.blob.errors import BlobError
+
+        @app.exception_handler(BlobError)
+        async def blob_unavailable(_, __):
+            return JSONResponse({"detail": "Case storage is temporarily unavailable."}, 503)
+
+    def binary_response(content, media_type, headers):
+        if config.serverless:
+            return StreamingResponse(iter(lambda data=BytesIO(content): data.read(64 * 1024), b""),
+                                     media_type=media_type, headers=headers)
+        return Response(content, media_type=media_type, headers=headers)
 
     @app.exception_handler(RequestValidationError)
     async def invalid_request(_, exc):
@@ -225,7 +258,7 @@ def create_app(settings: Settings | None = None):
         data = app.state.store.asset(case_id, name)
         if not data:
             raise HTTPException(404, "Evidence asset not found.")
-        return Response(data[1], media_type=data[0], headers={"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff"})
+        return binary_response(data[1], data[0], {"Cache-Control": "no-store", "X-Content-Type-Options": "nosniff"})
 
     @app.delete("/api/analysis/{case_id}", status_code=204)
     def delete(case_id: str):
@@ -273,7 +306,7 @@ def create_app(settings: Settings | None = None):
             raise HTTPException(404, "Analysis not found.")
         case, assets = snapshot
         pdf = generate_report(case, assets.get)
-        return Response(pdf, media_type="application/pdf", headers={
+        return binary_response(pdf, "application/pdf", {
             "Content-Disposition": f'attachment; filename="VeriPixel-{case_id[:12]}.pdf"', "Cache-Control": "no-store"})
 
     @app.post("/api/simulate", response_model=SimulationResult)
@@ -303,23 +336,40 @@ def create_app(settings: Settings | None = None):
 
     @app.post("/api/benchmark", response_model=Job, status_code=202)
     def benchmark(request: BenchmarkRequest = BenchmarkRequest()):
+        if config.serverless:
+            raise HTTPException(501, "New benchmark runs are available in the local app. This deployment shows a recorded run.")
         return app.state.jobs.start(request)
+
+    benchmark_dir = ROOT / "results" / "quick"
+    benchmark_id = "published-quick"
 
     @app.get("/api/benchmark/latest", response_model=Job | None)
     def latest():
+        if config.serverless:
+            summary = benchmark_dir / "summary.json"
+            if not summary.is_file():
+                return None
+            result = json.loads(summary.read_text(encoding="utf-8"))
+            return Job(id=benchmark_id, status="completed", progress=1, message="Recorded quick benchmark.",
+                       result=result, downloads={name: f"/api/benchmark/{benchmark_id}/files/{name}"
+                       for name in result["artifacts"] if Path(name).name == name and (benchmark_dir / name).is_file()})
         return app.state.jobs.get()
 
     @app.get("/api/benchmark/{job_id}", response_model=Job)
     def job(job_id: str):
-        record = app.state.jobs.get(job_id)
+        record = latest() if config.serverless and job_id == benchmark_id else (
+            None if config.serverless else app.state.jobs.get(job_id))
         if record is None:
             raise HTTPException(404, "Benchmark not found.")
         return record
 
     @app.get("/api/benchmark/{job_id}/files/{name}")
     def benchmark_file(job_id: str, name: str):
-        if name not in job(job_id)["downloads"]:
+        record = job(job_id)
+        if name not in (record.downloads if config.serverless else record["downloads"]):
             raise HTTPException(404, "Benchmark artifact not found.")
+        if config.serverless:
+            return FileResponse(benchmark_dir / name, filename=name)
         return FileResponse(app.state.jobs.root / job_id / name, filename=name)
 
     @app.get("/api/{unknown:path}", include_in_schema=False)

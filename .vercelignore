@@ -1,0 +1,14 @@
+.venv/
+tmp/
+output/
+data/
+datasets/
+node_modules/
+frontend/node_modules/
+.pytest_cache/
+__pycache__/
+docs/
+backend/tests/
+results/*
+!results/quick/
+!results/quick/**

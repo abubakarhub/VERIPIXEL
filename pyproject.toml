@@ -1,0 +1,21 @@
+[project]
+name = "veripixel"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi==0.115.6",
+    "pydantic==2.10.6",
+    "python-multipart==0.0.20",
+    "python-dotenv==1.2.1",
+    "opencv-python-headless==4.10.0.84",
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "Pillow==11.3.0",
+    "reportlab==4.2.5",
+    "onnxruntime==1.23.2",
+    "c2pa-python==0.39.0",
+    "vercel-blob==0.5.0",
+]
+
+[tool.vercel]
+entrypoint = "app:app"
