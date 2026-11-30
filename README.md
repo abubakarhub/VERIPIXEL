@@ -39,7 +39,7 @@ Vercel builds the Vite frontend from the repository root. Render runs the FastAP
 
 1. In Vercel, import the GitHub repo and choose a project name and domain. Keep **Root Directory** at the repository root and leave the build, install and output overrides disabled. The first deployment needs the backend URL from step 2.
 2. In Render, create a **Blueprint** from the same repo. Set `VERIPIXEL_ORIGINS` to the final Vercel origin, for example `https://your-project.vercel.app`. Separate additional trusted Vercel or custom domains with commas. Render generates `VERIPIXEL_ACCESS_PASSWORD` in the service's environment settings. Wait for the service to become healthy.
-3. Set `VERIPIXEL_BACKEND_URL` in Vercel to the Render HTTPS origin, for example `https://your-service.onrender.com`. Set it in every environment you intend to deploy. Deploy or redeploy for the rewrite to take effect.
+3. Before clicking **Deploy**, add `VERIPIXEL_BACKEND_URL` under **Environment Variables**. Use the Render HTTPS origin, for example `https://your-service.onrender.com`. Set it in every environment you intend to deploy. Vercel reads the variable during the build and generates the `/api/*` rewrite. Redeploy after changing the URL.
 4. Open the Vercel URL and click **Sign in to VeriPixel**. Enter `veripixel` as the username and the Render-generated password. Analyze a sample, open **Reports**, then reopen the saved case and download its PDF.
 
 Anyone with the password can see and delete cases in this deployment. Share it only with people who should have access to the same workspace. Keep the Render disk attached at `/var/data` to retain cases across restarts and deploys.
