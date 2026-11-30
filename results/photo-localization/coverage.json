@@ -1,0 +1,4482 @@
+{
+  "source": "ThaneJoss/COVERAGE, ForgeryVCR 832x832 PNG release",
+  "sha256": "8079bd790c028c20e733028c70d74ec12bee58718770118454ae6c2672bf0cdd",
+  "mask": "destination only",
+  "model": "bsds500-regions-v1",
+  "metrics": {
+    "previous_visible": {
+      "clean": {
+        "images": 100,
+        "any_highlight": 100,
+        "localized_iou_10": 0,
+        "outside_pixels": 10296063,
+        "marked_pixels": 10296063,
+        "reference_pixels": 0,
+        "precision": 0.0,
+        "recall": null,
+        "pixel_f_half": 0.0
+      },
+      "edited": {
+        "images": 100,
+        "any_highlight": 100,
+        "localized_iou_10": 66,
+        "outside_pixels": 10620672,
+        "marked_pixels": 14478238,
+        "reference_pixels": 7731761,
+        "precision": 0.26643891335395925,
+        "recall": 0.4989246304949157,
+        "pixel_f_half": 0.2938215298465849
+      }
+    },
+    "previous_at_128": {
+      "clean": {
+        "images": 100,
+        "any_highlight": 53,
+        "localized_iou_10": 0,
+        "outside_pixels": 481614,
+        "marked_pixels": 481614,
+        "reference_pixels": 0,
+        "precision": 0.0,
+        "recall": null,
+        "pixel_f_half": 0.0
+      },
+      "edited": {
+        "images": 100,
+        "any_highlight": 78,
+        "localized_iou_10": 9,
+        "outside_pixels": 477800,
+        "marked_pixels": 771337,
+        "reference_pixels": 7731761,
+        "precision": 0.3805560993443851,
+        "recall": 0.03796508971242127,
+        "pixel_f_half": 0.13568181664805262
+      }
+    },
+    "trained": {
+      "clean": {
+        "images": 100,
+        "any_highlight": 57,
+        "localized_iou_10": 0,
+        "outside_pixels": 1737072,
+        "marked_pixels": 1737072,
+        "reference_pixels": 0,
+        "precision": 0.0,
+        "recall": null,
+        "pixel_f_half": 0.0
+      },
+      "edited": {
+        "images": 100,
+        "any_highlight": 85,
+        "localized_iou_10": 65,
+        "outside_pixels": 3308691,
+        "marked_pixels": 5891840,
+        "reference_pixels": 7731761,
+        "precision": 0.4384282329459048,
+        "recall": 0.3340958159467164,
+        "pixel_f_half": 0.4126551988472775
+      }
+    }
+  },
+  "images": [
+    {
+      "id": "coverage_au/1.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          205598,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          21002,
+          0,
+          0
+        ],
+        "trained": [
+          67136,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/1t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          185439,
+          44913,
+          90516
+        ],
+        "previous_at_128": [
+          17818,
+          6587,
+          90516
+        ],
+        "trained": [
+          111488,
+          43230,
+          90516
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/2.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          108108,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          8077,
+          0,
+          0
+        ],
+        "trained": [
+          41600,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/2t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          93601,
+          12491,
+          80624
+        ],
+        "previous_at_128": [
+          4498,
+          484,
+          80624
+        ],
+        "trained": [
+          28656,
+          3072,
+          80624
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/3.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          83225,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          8319,
+          0,
+          0
+        ],
+        "trained": [
+          20048,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/3t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          87570,
+          37580,
+          95833
+        ],
+        "previous_at_128": [
+          9249,
+          7006,
+          95833
+        ],
+        "trained": [
+          25776,
+          11936,
+          95833
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/4.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          135892,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          16952,
+          0,
+          0
+        ],
+        "trained": [
+          32864,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/4t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          161801,
+          16073,
+          60824
+        ],
+        "previous_at_128": [
+          18573,
+          0,
+          60824
+        ],
+        "trained": [
+          44080,
+          8912,
+          60824
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/5.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          189308,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          6073,
+          0,
+          0
+        ],
+        "trained": [
+          22880,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/5t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          257402,
+          86052,
+          113446
+        ],
+        "previous_at_128": [
+          9774,
+          0,
+          113446
+        ],
+        "trained": [
+          116192,
+          55840,
+          113446
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/6.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          173607,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          13182,
+          0,
+          0
+        ],
+        "trained": [
+          75360,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/6t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          102312,
+          29800,
+          95701
+        ],
+        "previous_at_128": [
+          10794,
+          2077,
+          95701
+        ],
+        "trained": [
+          45808,
+          22285,
+          95701
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/7.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          44032,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/7t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          43008,
+          1465,
+          45208
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          45208
+        ],
+        "trained": [
+          0,
+          0,
+          45208
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/8.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          52897,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          941,
+          0,
+          0
+        ],
+        "trained": [
+          2704,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/8t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          115096,
+          42743,
+          76889
+        ],
+        "previous_at_128": [
+          5037,
+          2048,
+          76889
+        ],
+        "trained": [
+          20096,
+          9104,
+          76889
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/9.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          142336,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          13312,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/9t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          148480,
+          868,
+          55071
+        ],
+        "previous_at_128": [
+          13312,
+          0,
+          55071
+        ],
+        "trained": [
+          0,
+          0,
+          55071
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/10.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          43008,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/10t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          36864,
+          0,
+          21755
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          21755
+        ],
+        "trained": [
+          0,
+          0,
+          21755
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/11.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          95088,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          6658,
+          0,
+          0
+        ],
+        "trained": [
+          10128,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/11t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          101895,
+          22420,
+          140419
+        ],
+        "previous_at_128": [
+          3816,
+          928,
+          140419
+        ],
+        "trained": [
+          10576,
+          5312,
+          140419
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/12.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          170481,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          15794,
+          0,
+          0
+        ],
+        "trained": [
+          62800,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/12t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          184197,
+          46452,
+          86945
+        ],
+        "previous_at_128": [
+          15079,
+          7541,
+          86945
+        ],
+        "trained": [
+          70144,
+          31339,
+          86945
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/13.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          118191,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/13t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          154054,
+          33287,
+          61122
+        ],
+        "previous_at_128": [
+          6786,
+          2240,
+          61122
+        ],
+        "trained": [
+          55392,
+          31174,
+          61122
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/14.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          60416,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/14t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          104356,
+          29322,
+          63934
+        ],
+        "previous_at_128": [
+          5,
+          0,
+          63934
+        ],
+        "trained": [
+          14880,
+          7456,
+          63934
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/15.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          64667,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          4407,
+          0,
+          0
+        ],
+        "trained": [
+          12048,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/15t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          67542,
+          11068,
+          102773
+        ],
+        "previous_at_128": [
+          4124,
+          0,
+          102773
+        ],
+        "trained": [
+          12128,
+          0,
+          102773
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/16.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          4096,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/16t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          19343,
+          8015,
+          81925
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          81925
+        ],
+        "trained": [
+          864,
+          384,
+          81925
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/17.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          183716,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          17778,
+          0,
+          0
+        ],
+        "trained": [
+          71968,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/17t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          216810,
+          89039,
+          149583
+        ],
+        "previous_at_128": [
+          18608,
+          6144,
+          149583
+        ],
+        "trained": [
+          94000,
+          46992,
+          149583
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/18.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          47479,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/18t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          145162,
+          53388,
+          86353
+        ],
+        "previous_at_128": [
+          3385,
+          1871,
+          86353
+        ],
+        "trained": [
+          57760,
+          29047,
+          86353
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/19.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          125934,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          23428,
+          0,
+          0
+        ],
+        "trained": [
+          47312,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/19t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          248577,
+          108874,
+          172537
+        ],
+        "previous_at_128": [
+          19456,
+          9216,
+          172537
+        ],
+        "trained": [
+          193056,
+          95500,
+          172537
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/20.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          164643,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          52405,
+          0,
+          0
+        ],
+        "trained": [
+          52016,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/20t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          174299,
+          68886,
+          94228
+        ],
+        "previous_at_128": [
+          53467,
+          26274,
+          94228
+        ],
+        "trained": [
+          66048,
+          29586,
+          94228
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/21.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          124194,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          4881,
+          0,
+          0
+        ],
+        "trained": [
+          19168,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/21t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          124324,
+          15078,
+          28381
+        ],
+        "previous_at_128": [
+          8521,
+          4096,
+          28381
+        ],
+        "trained": [
+          22736,
+          10384,
+          28381
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/22.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          50176,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/22t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          44032,
+          5161,
+          82884
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          82884
+        ],
+        "trained": [
+          0,
+          0,
+          82884
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/23.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          113743,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          13624,
+          0,
+          0
+        ],
+        "trained": [
+          34064,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/23t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          194282,
+          71211,
+          91799
+        ],
+        "previous_at_128": [
+          20992,
+          9065,
+          91799
+        ],
+        "trained": [
+          130768,
+          64603,
+          91799
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/24.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          78727,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          2924,
+          0,
+          0
+        ],
+        "trained": [
+          4016,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/24t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          177849,
+          70479,
+          93942
+        ],
+        "previous_at_128": [
+          3072,
+          1024,
+          93942
+        ],
+        "trained": [
+          128688,
+          64449,
+          93942
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/25.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          118530,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          10463,
+          0,
+          0
+        ],
+        "trained": [
+          21216,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/25t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          105335,
+          5873,
+          101910
+        ],
+        "previous_at_128": [
+          985,
+          0,
+          101910
+        ],
+        "trained": [
+          1984,
+          0,
+          101910
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/26.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          88064,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/26t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          102338,
+          24040,
+          133938
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          133938
+        ],
+        "trained": [
+          144,
+          0,
+          133938
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/27.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          128162,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          17051,
+          0,
+          0
+        ],
+        "trained": [
+          27472,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/27t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          169477,
+          35795,
+          88275
+        ],
+        "previous_at_128": [
+          13009,
+          690,
+          88275
+        ],
+        "trained": [
+          42720,
+          13500,
+          88275
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/28.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          49651,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          2976,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/28t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          81893,
+          39557,
+          47366
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          47366
+        ],
+        "trained": [
+          32512,
+          15565,
+          47366
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/29.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          78524,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/29t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          144066,
+          39987,
+          95735
+        ],
+        "previous_at_128": [
+          2818,
+          1095,
+          95735
+        ],
+        "trained": [
+          33392,
+          17792,
+          95735
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/30.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          103915,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/30t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          118415,
+          8805,
+          16007
+        ],
+        "previous_at_128": [
+          2569,
+          558,
+          16007
+        ],
+        "trained": [
+          2800,
+          944,
+          16007
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/31.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          32066,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/31t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          150469,
+          66836,
+          103367
+        ],
+        "previous_at_128": [
+          5120,
+          3072,
+          103367
+        ],
+        "trained": [
+          113040,
+          56151,
+          103367
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/32.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          166286,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          5019,
+          0,
+          0
+        ],
+        "trained": [
+          7520,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/32t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          179586,
+          18713,
+          56257
+        ],
+        "previous_at_128": [
+          10238,
+          6682,
+          56257
+        ],
+        "trained": [
+          65360,
+          14864,
+          56257
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/33.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          185382,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          9214,
+          0,
+          0
+        ],
+        "trained": [
+          69776,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/33t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          278481,
+          100675,
+          153688
+        ],
+        "previous_at_128": [
+          25163,
+          12801,
+          153688
+        ],
+        "trained": [
+          145648,
+          68464,
+          153688
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/34.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          111616,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/34t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          111616,
+          7521,
+          61787
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          61787
+        ],
+        "trained": [
+          0,
+          0,
+          61787
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/35.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          149268,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          4032,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/35t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          150030,
+          15796,
+          94448
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          94448
+        ],
+        "trained": [
+          7040,
+          3716,
+          94448
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/36.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          59277,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          3267,
+          0,
+          0
+        ],
+        "trained": [
+          8576,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/36t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          113573,
+          39532,
+          55238
+        ],
+        "previous_at_128": [
+          10185,
+          5024,
+          55238
+        ],
+        "trained": [
+          55072,
+          27924,
+          55238
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/37.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          89088,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/37t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          221608,
+          46114,
+          70177
+        ],
+        "previous_at_128": [
+          17050,
+          8119,
+          70177
+        ],
+        "trained": [
+          161376,
+          43358,
+          70177
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/38.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          152819,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          10018,
+          0,
+          0
+        ],
+        "trained": [
+          50464,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/38t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          180538,
+          47790,
+          71049
+        ],
+        "previous_at_128": [
+          8162,
+          1587,
+          71049
+        ],
+        "trained": [
+          110944,
+          39608,
+          71049
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/39.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          71867,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/39t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          99120,
+          22971,
+          84499
+        ],
+        "previous_at_128": [
+          1226,
+          0,
+          84499
+        ],
+        "trained": [
+          23728,
+          12928,
+          84499
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/40.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          88064,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/40t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          89279,
+          191,
+          10381
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          10381
+        ],
+        "trained": [
+          0,
+          0,
+          10381
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/41.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          160196,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          7614,
+          0,
+          0
+        ],
+        "trained": [
+          36800,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/41t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          151661,
+          30400,
+          42221
+        ],
+        "previous_at_128": [
+          5994,
+          1320,
+          42221
+        ],
+        "trained": [
+          39248,
+          12472,
+          42221
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/42.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          33792,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/42t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          132304,
+          23587,
+          36102
+        ],
+        "previous_at_128": [
+          2048,
+          1024,
+          36102
+        ],
+        "trained": [
+          52320,
+          10144,
+          36102
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/43.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          81920,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/43t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          115641,
+          27135,
+          68826
+        ],
+        "previous_at_128": [
+          1068,
+          0,
+          68826
+        ],
+        "trained": [
+          26784,
+          17656,
+          68826
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/44.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          53135,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/44t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          60879,
+          5372,
+          37012
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          37012
+        ],
+        "trained": [
+          4416,
+          2461,
+          37012
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/45.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          44431,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          660,
+          0,
+          0
+        ],
+        "trained": [
+          4736,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/45t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          204207,
+          66877,
+          96066
+        ],
+        "previous_at_128": [
+          2571,
+          148,
+          96066
+        ],
+        "trained": [
+          100912,
+          42633,
+          96066
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/46.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          65407,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/46t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          63472,
+          823,
+          1888
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          1888
+        ],
+        "trained": [
+          0,
+          0,
+          1888
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/47.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          44786,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/47t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          45056,
+          2056,
+          13936
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          13936
+        ],
+        "trained": [
+          0,
+          0,
+          13936
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/48.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          189616,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          11771,
+          0,
+          0
+        ],
+        "trained": [
+          63456,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/48t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          204377,
+          30996,
+          65547
+        ],
+        "previous_at_128": [
+          10778,
+          3260,
+          65547
+        ],
+        "trained": [
+          102800,
+          23077,
+          65547
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/49.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          76362,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          5879,
+          0,
+          0
+        ],
+        "trained": [
+          7600,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/49t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          74384,
+          4131,
+          17715
+        ],
+        "previous_at_128": [
+          6203,
+          0,
+          17715
+        ],
+        "trained": [
+          8144,
+          840,
+          17715
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/50.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          11412,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/50t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          112498,
+          49802,
+          110320
+        ],
+        "previous_at_128": [
+          199,
+          0,
+          110320
+        ],
+        "trained": [
+          51616,
+          26238,
+          110320
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/51.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          184509,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          14834,
+          0,
+          0
+        ],
+        "trained": [
+          62448,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/51t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          281259,
+          126494,
+          138796
+        ],
+        "previous_at_128": [
+          21553,
+          13838,
+          138796
+        ],
+        "trained": [
+          207728,
+          103507,
+          138796
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/52.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          140661,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          5388,
+          0,
+          0
+        ],
+        "trained": [
+          46720,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/52t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          127196,
+          21045,
+          90832
+        ],
+        "previous_at_128": [
+          1707,
+          0,
+          90832
+        ],
+        "trained": [
+          52336,
+          12656,
+          90832
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/53.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          58368,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/53t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          110337,
+          31933,
+          70566
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          70566
+        ],
+        "trained": [
+          89184,
+          46624,
+          70566
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/54.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          99350,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          5284,
+          0,
+          0
+        ],
+        "trained": [
+          8560,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/54t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          117838,
+          16272,
+          46547
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          46547
+        ],
+        "trained": [
+          0,
+          0,
+          46547
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/55.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          41683,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/55t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          49897,
+          11687,
+          91746
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          91746
+        ],
+        "trained": [
+          0,
+          0,
+          91746
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/56.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          51200,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/56t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          59392,
+          4922,
+          21048
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          21048
+        ],
+        "trained": [
+          0,
+          0,
+          21048
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/57.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          88362,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          4032,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/57t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          90110,
+          2049,
+          11767
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          11767
+        ],
+        "trained": [
+          4352,
+          572,
+          11767
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/58.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          41984,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/58t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          46347,
+          1779,
+          6838
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          6838
+        ],
+        "trained": [
+          0,
+          0,
+          6838
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/59.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          157101,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          16024,
+          0,
+          0
+        ],
+        "trained": [
+          74512,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/59t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          131595,
+          16546,
+          84182
+        ],
+        "previous_at_128": [
+          12316,
+          0,
+          84182
+        ],
+        "trained": [
+          54224,
+          7147,
+          84182
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/60.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          100819,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/60t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          101238,
+          5308,
+          20138
+        ],
+        "previous_at_128": [
+          845,
+          577,
+          20138
+        ],
+        "trained": [
+          2320,
+          1360,
+          20138
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/61.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          73837,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          240,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/61t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          137181,
+          31353,
+          41089
+        ],
+        "previous_at_128": [
+          2207,
+          543,
+          41089
+        ],
+        "trained": [
+          3360,
+          892,
+          41089
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/62.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          90803,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          260,
+          0,
+          0
+        ],
+        "trained": [
+          160,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/62t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          110473,
+          10739,
+          25029
+        ],
+        "previous_at_128": [
+          516,
+          0,
+          25029
+        ],
+        "trained": [
+          9904,
+          4752,
+          25029
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/63.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          134889,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          7218,
+          0,
+          0
+        ],
+        "trained": [
+          1664,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/63t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          134253,
+          44618,
+          118591
+        ],
+        "previous_at_128": [
+          2185,
+          388,
+          118591
+        ],
+        "trained": [
+          720,
+          368,
+          118591
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/64.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          82945,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          3786,
+          0,
+          0
+        ],
+        "trained": [
+          14048,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/64t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          106023,
+          22473,
+          64484
+        ],
+        "previous_at_128": [
+          7080,
+          371,
+          64484
+        ],
+        "trained": [
+          64464,
+          30659,
+          64484
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/65.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          117427,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          7754,
+          0,
+          0
+        ],
+        "trained": [
+          13856,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/65t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          119162,
+          9106,
+          15662
+        ],
+        "previous_at_128": [
+          8161,
+          2560,
+          15662
+        ],
+        "trained": [
+          16816,
+          5008,
+          15662
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/66.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          78860,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          992,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/66t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          118354,
+          37136,
+          92756
+        ],
+        "previous_at_128": [
+          3716,
+          2174,
+          92756
+        ],
+        "trained": [
+          19984,
+          10424,
+          92756
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/67.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          90112,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/67t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          98304,
+          13870,
+          158912
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          158912
+        ],
+        "trained": [
+          0,
+          0,
+          158912
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/68.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          132083,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          2388,
+          0,
+          0
+        ],
+        "trained": [
+          9776,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/68t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          137728,
+          14065,
+          37687
+        ],
+        "previous_at_128": [
+          10855,
+          3181,
+          37687
+        ],
+        "trained": [
+          18768,
+          5817,
+          37687
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/69.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          278299,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          8134,
+          0,
+          0
+        ],
+        "trained": [
+          199296,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/69t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          287216,
+          109616,
+          121638
+        ],
+        "previous_at_128": [
+          7769,
+          1024,
+          121638
+        ],
+        "trained": [
+          220624,
+          87934,
+          121638
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/70.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          131463,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          550,
+          0,
+          0
+        ],
+        "trained": [
+          18816,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/70t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          133142,
+          4020,
+          41579
+        ],
+        "previous_at_128": [
+          550,
+          0,
+          41579
+        ],
+        "trained": [
+          19376,
+          508,
+          41579
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/71.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          94581,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/71t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          105500,
+          11746,
+          57584
+        ],
+        "previous_at_128": [
+          868,
+          666,
+          57584
+        ],
+        "trained": [
+          6336,
+          1648,
+          57584
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/72.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          152903,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          20160,
+          0,
+          0
+        ],
+        "trained": [
+          46336,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/72t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          200819,
+          87817,
+          97580
+        ],
+        "previous_at_128": [
+          54467,
+          27616,
+          97580
+        ],
+        "trained": [
+          156176,
+          76936,
+          97580
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/73.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          124953,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          8456,
+          0,
+          0
+        ],
+        "trained": [
+          42224,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/73t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          121152,
+          29214,
+          31870
+        ],
+        "previous_at_128": [
+          6675,
+          4095,
+          31870
+        ],
+        "trained": [
+          50368,
+          25296,
+          31870
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/74.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          62464,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/74t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          167698,
+          48163,
+          59961
+        ],
+        "previous_at_128": [
+          8739,
+          6585,
+          59961
+        ],
+        "trained": [
+          129920,
+          50407,
+          59961
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/75.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          90361,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          4236,
+          0,
+          0
+        ],
+        "trained": [
+          9472,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/75t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          143422,
+          51406,
+          105045
+        ],
+        "previous_at_128": [
+          8345,
+          3045,
+          105045
+        ],
+        "trained": [
+          41472,
+          20748,
+          105045
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/76.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          101427,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/76t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          154034,
+          34060,
+          83839
+        ],
+        "previous_at_128": [
+          133,
+          133,
+          83839
+        ],
+        "trained": [
+          36432,
+          19597,
+          83839
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/77.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          110199,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          897,
+          0,
+          0
+        ],
+        "trained": [
+          1696,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/77t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          224718,
+          72109,
+          91927
+        ],
+        "previous_at_128": [
+          15741,
+          6158,
+          91927
+        ],
+        "trained": [
+          139024,
+          69668,
+          91927
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/78.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          56320,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/78t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          82660,
+          23728,
+          39294
+        ],
+        "previous_at_128": [
+          20260,
+          7814,
+          39294
+        ],
+        "trained": [
+          58240,
+          22324,
+          39294
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/79.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          59079,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/79t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          171263,
+          66505,
+          78593
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          78593
+        ],
+        "trained": [
+          128944,
+          63953,
+          78593
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/80.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          115463,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/80t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          161030,
+          27455,
+          30275
+        ],
+        "previous_at_128": [
+          7141,
+          2008,
+          30275
+        ],
+        "trained": [
+          56400,
+          26600,
+          30275
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/81.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          91136,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/81t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          193985,
+          69346,
+          109008
+        ],
+        "previous_at_128": [
+          18983,
+          7533,
+          109008
+        ],
+        "trained": [
+          86016,
+          43420,
+          109008
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/82.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          64512,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/82t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          175027,
+          57437,
+          85229
+        ],
+        "previous_at_128": [
+          1024,
+          0,
+          85229
+        ],
+        "trained": [
+          101712,
+          50816,
+          85229
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/83.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          44032,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/83t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          264958,
+          117199,
+          143484
+        ],
+        "previous_at_128": [
+          6420,
+          4096,
+          143484
+        ],
+        "trained": [
+          94256,
+          48040,
+          143484
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/84.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          98089,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          3994,
+          0,
+          0
+        ],
+        "trained": [
+          11952,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/84t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          164968,
+          66333,
+          115052
+        ],
+        "previous_at_128": [
+          18807,
+          11165,
+          115052
+        ],
+        "trained": [
+          123616,
+          62041,
+          115052
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/85.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          108929,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          7707,
+          0,
+          0
+        ],
+        "trained": [
+          11392,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/85t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          204292,
+          60581,
+          77968
+        ],
+        "previous_at_128": [
+          10159,
+          2517,
+          77968
+        ],
+        "trained": [
+          105904,
+          49570,
+          77968
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/86.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          93634,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          321,
+          0,
+          0
+        ],
+        "trained": [
+          496,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/86t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          138535,
+          40870,
+          107314
+        ],
+        "previous_at_128": [
+          4679,
+          2155,
+          107314
+        ],
+        "trained": [
+          30928,
+          15488,
+          107314
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/87.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          126691,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          2709,
+          0,
+          0
+        ],
+        "trained": [
+          5424,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/87t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          225081,
+          68075,
+          118342
+        ],
+        "previous_at_128": [
+          26664,
+          9160,
+          118342
+        ],
+        "trained": [
+          120800,
+          54944,
+          118342
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/88.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          91672,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          15022,
+          0,
+          0
+        ],
+        "trained": [
+          17872,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/88t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          107004,
+          29738,
+          87079
+        ],
+        "previous_at_128": [
+          21421,
+          5891,
+          87079
+        ],
+        "trained": [
+          30768,
+          10712,
+          87079
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/89.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          88156,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          195,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/89t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          192492,
+          74572,
+          91045
+        ],
+        "previous_at_128": [
+          6008,
+          3127,
+          91045
+        ],
+        "trained": [
+          102272,
+          51149,
+          91045
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/90.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          159049,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          4283,
+          0,
+          0
+        ],
+        "trained": [
+          11232,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/90t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          279578,
+          58737,
+          72718
+        ],
+        "previous_at_128": [
+          6846,
+          0,
+          72718
+        ],
+        "trained": [
+          147280,
+          63507,
+          72718
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/91.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          232405,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          12045,
+          0,
+          0
+        ],
+        "trained": [
+          70688,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/91t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          233980,
+          15661,
+          37752
+        ],
+        "previous_at_128": [
+          14897,
+          2752,
+          37752
+        ],
+        "trained": [
+          89952,
+          12370,
+          37752
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/92.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          72634,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          2224,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/92t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          219916,
+          101759,
+          189330
+        ],
+        "previous_at_128": [
+          11471,
+          3673,
+          189330
+        ],
+        "trained": [
+          144944,
+          72678,
+          189330
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/93.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          122134,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          3601,
+          0,
+          0
+        ],
+        "trained": [
+          42064,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/93t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          144148,
+          54832,
+          64632
+        ],
+        "previous_at_128": [
+          1647,
+          1605,
+          64632
+        ],
+        "trained": [
+          98176,
+          48456,
+          64632
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/94.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          254160,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          11783,
+          0,
+          0
+        ],
+        "trained": [
+          108064,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/94t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          326196,
+          144322,
+          193109
+        ],
+        "previous_at_128": [
+          19342,
+          14222,
+          193109
+        ],
+        "trained": [
+          306864,
+          155076,
+          193109
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/95.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          104448,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/95t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          125113,
+          2750,
+          10924
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          10924
+        ],
+        "trained": [
+          0,
+          0,
+          10924
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/96.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          99328,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/96t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          166086,
+          46828,
+          135750
+        ],
+        "previous_at_128": [
+          7819,
+          1588,
+          135750
+        ],
+        "trained": [
+          47456,
+          24048,
+          135750
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/97.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          34816,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/97t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          237875,
+          108898,
+          127713
+        ],
+        "previous_at_128": [
+          9534,
+          4461,
+          127713
+        ],
+        "trained": [
+          124464,
+          60349,
+          127713
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/98.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          56320,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/98t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          62464,
+          461,
+          8723
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          8723
+        ],
+        "trained": [
+          0,
+          0,
+          8723
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/99.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          109435,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          3872,
+          0,
+          0
+        ],
+        "trained": [
+          20080,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/99t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          156383,
+          18290,
+          71426
+        ],
+        "previous_at_128": [
+          3462,
+          0,
+          71426
+        ],
+        "trained": [
+          65632,
+          17937,
+          71426
+        ]
+      }
+    },
+    {
+      "id": "coverage_au/100.png",
+      "label": 0,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          88780,
+          0,
+          0
+        ],
+        "previous_at_128": [
+          0,
+          0,
+          0
+        ],
+        "trained": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "coverage_tp/forged/100t.png",
+      "label": 1,
+      "version": "bsds500-regions-v1",
+      "counts": {
+        "previous_visible": [
+          182218,
+          67603,
+          102861
+        ],
+        "previous_at_128": [
+          8573,
+          4835,
+          102861
+        ],
+        "trained": [
+          52192,
+          26203,
+          102861
+        ]
+      }
+    }
+  ]
+}

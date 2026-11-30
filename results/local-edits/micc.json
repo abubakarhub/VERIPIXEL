@@ -1,0 +1,1560 @@
+{
+  "dataset": "MICC-F220",
+  "labels": "image-level only",
+  "counts": {
+    "highlight_pixels": {
+      "clean": 1,
+      "edited": 1
+    },
+    "previous_visible_pixels": {
+      "clean": 110,
+      "edited": 110
+    },
+    "previous_mask_pixels": {
+      "clean": 0,
+      "edited": 8
+    }
+  },
+  "images": [
+    {
+      "id": "CRW_4853tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 85669,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 86375,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 83615,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 87679,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 90133,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 83170,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 75048,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 87828,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 84414,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 94790,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69777,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 70736,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69778,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67788,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67772,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 64945,
+      "previous_mask_pixels": 534
+    },
+    {
+      "id": "CRW_4901_JFRtamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 64926,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68065,
+      "previous_mask_pixels": 534
+    },
+    {
+      "id": "CRW_4901_JFRtamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68717,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFRtamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68328,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 96362,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 99328,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 97280,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 99328,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 96256,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 94208,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 93184,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 94464,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 92160,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 97280,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67879,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65982,
+      "previous_mask_pixels": 170
+    },
+    {
+      "id": "DSC_0812tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 71152,
+      "previous_mask_pixels": 900
+    },
+    {
+      "id": "DSC_0812tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65517,
+      "previous_mask_pixels": 856
+    },
+    {
+      "id": "DSC_0812tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67749,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69545,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68071,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67547,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67413,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67474,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 59941,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 63035,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65666,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62666,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61561,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61919,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 59133,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62465,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61364,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62130,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 3056,
+      "previous_visible_pixels": 98450,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 100090,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 101868,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 100520,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 99167,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 99233,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 100094,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 95565,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 97772,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 98346,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61471,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60480,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 59489,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 59476,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 58521,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 59696,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 57207,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 58128,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 57283,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 58237,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 93944,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 89115,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 92915,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 86276,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 89478,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 89206,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 98823,
+      "previous_mask_pixels": 88
+    },
+    {
+      "id": "DSCF8tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 89503,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 96100,
+      "previous_mask_pixels": 192
+    },
+    {
+      "id": "DSCF8tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 97240,
+      "previous_mask_pixels": 319
+    },
+    {
+      "id": "DSCN41tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 46390,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 48596,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 42698,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 47528,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 45477,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 42496,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 48585,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 46597,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 47592,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 48561,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 90456,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 87593,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 80738,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 77969,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 76288,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 94497,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 87422,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 87237,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 91874,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 92683,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp1.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 64794,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp131.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 58890,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp132.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61932,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp133.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 58862,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp134.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61167,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp176.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69600,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp237.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65185,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp25.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 64219,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp27.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 63733,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61tamp37.jpg",
+      "label": 1,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62970,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4809_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65643,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4810_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 77056,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4814_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 57344,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4815_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 85787,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4817_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68096,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4818_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65536,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4820_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60160,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4821_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68352,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4822_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 82944,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4823_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 75264,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4825_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 63488,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4827_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 71994,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4829_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 64215,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4830_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69632,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4831_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 87552,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4833_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 83343,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4834_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 63488,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4835_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 85248,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4836_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62128,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4838_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 73728,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4839_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 77730,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4840_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 89088,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4841_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 76800,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4842_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60416,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4848_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 75979,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4852_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 49916,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4853_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 84992,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "CRW_4901_JFR_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 70257,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0535_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 96256,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_0812_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60416,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1535_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60416,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1538_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 35072,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1539_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62464,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1540_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 93440,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1542_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 84992,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1546_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 90880,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1549_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 40941,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1550_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 48128,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1554_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 48384,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1557_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 47360,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1561_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 558,
+      "previous_visible_pixels": 104448,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1567_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 64512,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1568_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 55296,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1570_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 73984,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1571_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67584,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1572_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62464,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1573_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 54272,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1575_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 74240,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1576_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62976,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1580_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65536,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1581_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 86016,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSC_1595_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 73728,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF10_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69888,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF11_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 68096,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF12_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 73728,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF13_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 54441,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF14_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 55552,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF15_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 66560,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF16_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 66560,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF1853_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 70656,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF18_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 71680,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF1_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 80384,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF2059_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 67584,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF2_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 62464,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF3_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 36864,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF4_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 75264,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF5_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 72960,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF6_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61987,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF7_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 57344,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF8_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 80384,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCF9_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 83200,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2320_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69632,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2321_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 90368,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2322_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 56320,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2323_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 66560,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2324_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 71936,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2325_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 7168,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2326_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 56320,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2327_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 50176,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2328_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 61440,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN2329_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65536,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN41_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 46080,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN43_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 47104,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN44_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69632,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN45_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 82944,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN46_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60416,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN47_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65536,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN48_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 53248,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN49_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 123904,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "DSCN50_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 49152,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "IMG_32_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 92416,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "nikon_7_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 73728,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000213_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 105728,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000231_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 66560,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000293_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 117760,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000318_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 81920,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000472_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 99328,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000528_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 80896,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "P1000553_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 108044,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_61_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 60672,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_63_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 69632,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_64_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 55296,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_65_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 110592,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_66_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 97280,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_67_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 90624,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_68_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 118784,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_69_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 79872,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_70_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 41216,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_71_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 65536,
+      "previous_mask_pixels": 0
+    },
+    {
+      "id": "sony_72_scale.jpg",
+      "label": 0,
+      "highlight_pixels": 0,
+      "previous_visible_pixels": 107520,
+      "previous_mask_pixels": 0
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "settings": {
+    "version": "texture-confirmation-v1",
+    "threshold": 165,
+    "calibration_families": [
+      1,
+      3,
+      5,
+      8,
+      11,
+      18,
+      19,
+      22,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      34,
+      38,
+      39,
+      40,
+      43,
+      46,
+      47,
+      51,
+      52,
+      53,
+      57,
+      58,
+      60,
+      62,
+      71,
+      72,
+      77,
+      79,
+      80,
+      81,
+      82,
+      87,
+      93,
+      95,
+      98,
+      100
+    ],
+    "calibration_alarms": 2
+  },
+  "evaluation_masks": "destination only",
+  "groups": {
+    "reserved_pairs": {
+      "clean": {
+        "previous_visible": {
+          "images": 60,
+          "any_highlight": 60,
+          "localized_iou_10": 0,
+          "outside_pixels": 6371281,
+          "marked_pixels": 6371281,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        },
+        "previous_at_128": {
+          "images": 60,
+          "any_highlight": 37,
+          "localized_iou_10": 0,
+          "outside_pixels": 329812,
+          "marked_pixels": 329812,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        },
+        "first_model": {
+          "images": 60,
+          "any_highlight": 39,
+          "localized_iou_10": 0,
+          "outside_pixels": 1255856,
+          "marked_pixels": 1255856,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        },
+        "confirmed": {
+          "images": 60,
+          "any_highlight": 4,
+          "localized_iou_10": 0,
+          "outside_pixels": 30416,
+          "marked_pixels": 30416,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        }
+      },
+      "edited": {
+        "previous_visible": {
+          "images": 60,
+          "any_highlight": 60,
+          "localized_iou_10": 40,
+          "outside_pixels": 6620085,
+          "marked_pixels": 9028493,
+          "reference_pixels": 4857643,
+          "precision": 0.2667563678678158,
+          "recall": 0.4957976533063463,
+          "pixel_f_half": 0.29391177282125686
+        },
+        "previous_at_128": {
+          "images": 60,
+          "any_highlight": 51,
+          "localized_iou_10": 8,
+          "outside_pixels": 325281,
+          "marked_pixels": 513236,
+          "reference_pixels": 4857643,
+          "precision": 0.3662155421677357,
+          "recall": 0.03869263344383274,
+          "pixel_f_half": 0.135990618452528
+        },
+        "first_model": {
+          "images": 60,
+          "any_highlight": 53,
+          "localized_iou_10": 41,
+          "outside_pixels": 2187216,
+          "marked_pixels": 3770288,
+          "reference_pixels": 4857643,
+          "precision": 0.41988092156355167,
+          "recall": 0.3258930308382069,
+          "pixel_f_half": 0.39698286681818035
+        },
+        "confirmed": {
+          "images": 60,
+          "any_highlight": 36,
+          "localized_iou_10": 22,
+          "outside_pixels": 933378,
+          "marked_pixels": 1766112,
+          "reference_pixels": 4857643,
+          "precision": 0.471506903299451,
+          "recall": 0.171427583295026,
+          "pixel_f_half": 0.34923991101896473
+        }
+      }
+    },
+    "all_including_calibration": {
+      "clean": {
+        "previous_visible": {
+          "images": 100,
+          "any_highlight": 100,
+          "localized_iou_10": 0,
+          "outside_pixels": 10296063,
+          "marked_pixels": 10296063,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        },
+        "previous_at_128": {
+          "images": 100,
+          "any_highlight": 53,
+          "localized_iou_10": 0,
+          "outside_pixels": 481614,
+          "marked_pixels": 481614,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        },
+        "first_model": {
+          "images": 100,
+          "any_highlight": 57,
+          "localized_iou_10": 0,
+          "outside_pixels": 1737072,
+          "marked_pixels": 1737072,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        },
+        "confirmed": {
+          "images": 100,
+          "any_highlight": 6,
+          "localized_iou_10": 0,
+          "outside_pixels": 42064,
+          "marked_pixels": 42064,
+          "reference_pixels": 0,
+          "precision": 0.0,
+          "recall": null,
+          "pixel_f_half": 0.0
+        }
+      },
+      "edited": {
+        "previous_visible": {
+          "images": 100,
+          "any_highlight": 100,
+          "localized_iou_10": 66,
+          "outside_pixels": 10620672,
+          "marked_pixels": 14478238,
+          "reference_pixels": 7731761,
+          "precision": 0.26643891335395925,
+          "recall": 0.4989246304949157,
+          "pixel_f_half": 0.2938215298465849
+        },
+        "previous_at_128": {
+          "images": 100,
+          "any_highlight": 78,
+          "localized_iou_10": 9,
+          "outside_pixels": 477800,
+          "marked_pixels": 771337,
+          "reference_pixels": 7731761,
+          "precision": 0.3805560993443851,
+          "recall": 0.03796508971242127,
+          "pixel_f_half": 0.13568181664805262
+        },
+        "first_model": {
+          "images": 100,
+          "any_highlight": 85,
+          "localized_iou_10": 65,
+          "outside_pixels": 3308691,
+          "marked_pixels": 5891840,
+          "reference_pixels": 7731761,
+          "precision": 0.4384282329459048,
+          "recall": 0.3340958159467164,
+          "pixel_f_half": 0.4126551988472775
+        },
+        "confirmed": {
+          "images": 100,
+          "any_highlight": 55,
+          "localized_iou_10": 33,
+          "outside_pixels": 1551546,
+          "marked_pixels": 2998640,
+          "reference_pixels": 7731761,
+          "precision": 0.4825834378251474,
+          "recall": 0.18716227777863284,
+          "pixel_f_half": 0.3667926725921169
+        }
+      }
+    }
+  }
+}

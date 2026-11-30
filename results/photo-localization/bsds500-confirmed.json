@@ -1,0 +1,82 @@
+{
+  "dataset": "BSDS500 controlled edits on test photos",
+  "metrics": {
+    "brightness": {
+      "images": 200,
+      "any_highlight": 0,
+      "localized_iou_10": 0,
+      "outside_pixels": 0,
+      "marked_pixels": 0,
+      "reference_pixels": 2085970,
+      "precision": null,
+      "recall": 0.0,
+      "pixel_f_half": 0.0
+    },
+    "copy": {
+      "images": 200,
+      "any_highlight": 80,
+      "localized_iou_10": 73,
+      "outside_pixels": 184,
+      "marked_pixels": 899351,
+      "reference_pixels": 4243360,
+      "precision": 0.999795408022007,
+      "recall": 0.21189976810829153,
+      "pixel_f_half": 0.573392465326083
+    },
+    "original": {
+      "images": 200,
+      "any_highlight": 0,
+      "localized_iou_10": 0,
+      "outside_pixels": 0,
+      "marked_pixels": 0,
+      "reference_pixels": 0,
+      "precision": null,
+      "recall": null,
+      "pixel_f_half": 0
+    },
+    "reexport": {
+      "images": 200,
+      "any_highlight": 0,
+      "localized_iou_10": 0,
+      "outside_pixels": 0,
+      "marked_pixels": 0,
+      "reference_pixels": 0,
+      "precision": null,
+      "recall": null,
+      "pixel_f_half": 0
+    },
+    "splice": {
+      "images": 200,
+      "any_highlight": 0,
+      "localized_iou_10": 0,
+      "outside_pixels": 0,
+      "marked_pixels": 0,
+      "reference_pixels": 1795279,
+      "precision": null,
+      "recall": 0.0,
+      "pixel_f_half": 0.0
+    },
+    "transformed_copy": {
+      "images": 200,
+      "any_highlight": 67,
+      "localized_iou_10": 60,
+      "outside_pixels": 58,
+      "marked_pixels": 707932,
+      "reference_pixels": 4210619,
+      "precision": 0.99991807122718,
+      "recall": 0.16811637433830987,
+      "pixel_f_half": 0.5025838687017269
+    },
+    "all": {
+      "images": 1200,
+      "any_highlight": 147,
+      "localized_iou_10": 133,
+      "outside_pixels": 242,
+      "marked_pixels": 1607283,
+      "reference_pixels": 12335228,
+      "precision": 0.9998494353514595,
+      "recall": 0.1302806077034004,
+      "pixel_f_half": 0.42821631006866206
+    }
+  }
+}

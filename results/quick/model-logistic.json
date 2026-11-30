@@ -1,0 +1,132 @@
+{
+  "algorithm": "logistic",
+  "schema": "veripixel.detector-scores.v1",
+  "features": [
+    "sift.score",
+    "sift.available",
+    "orb.score",
+    "orb.available",
+    "ela.score",
+    "ela.available",
+    "noise.score",
+    "noise.available",
+    "dct.score",
+    "dct.available"
+  ],
+  "versions": {
+    "sift": "1.0.0",
+    "orb": "1.0.0",
+    "ela": "1.0.0",
+    "noise": "1.0.0",
+    "dct": "1.0.0",
+    "fusion": "1.0.0",
+    "metadata": "1.0.0"
+  },
+  "sklearn": "1.6.1",
+  "seed": 42,
+  "train_count": 24,
+  "fit_parameters": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 400,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "score_kind": "uncalibrated classifier output",
+  "coef": [
+    0.8000559357836653,
+    0.0006232783917109226,
+    1.2443730459887632,
+    0.0006232783917109226,
+    0.053609043523120875,
+    0.0006232783917109226,
+    0.25356764902605927,
+    0.0006232783917109226,
+    0.2268513114833919,
+    0.0006232783917109033
+  ],
+  "intercept": -0.7201413401330102,
+  "evaluation": {
+    "accuracy": 0.6666666666666666,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8,
+    "fpr": 1.0,
+    "roc_auc": 0.875,
+    "confusion_matrix": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "roc": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.25
+      ],
+      [
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.75
+      ],
+      [
+        0.5,
+        0.75
+      ],
+      [
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "threshold": 0.333381838680293,
+    "threshold_source": "validation F1",
+    "n": 6,
+    "n_total": 6,
+    "coverage": 1.0,
+    "n_masks": 0,
+    "iou": null,
+    "pixel_f1": null,
+    "latency_ms": 104.44953333332694
+  },
+  "dataset": "synthetic",
+  "family_splits": {
+    "scene-42-10": "test",
+    "scene-42-09": "test",
+    "scene-42-11": "validation",
+    "scene-42-01": "validation",
+    "scene-42-03": "train",
+    "scene-42-04": "train",
+    "scene-42-08": "train",
+    "scene-42-00": "train",
+    "scene-42-07": "train",
+    "scene-42-05": "train",
+    "scene-42-02": "train",
+    "scene-42-06": "train"
+  },
+  "experimental_profile": "quick"
+}

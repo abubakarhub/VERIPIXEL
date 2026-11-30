@@ -1,0 +1,827 @@
+{
+  "training": {
+    "ai": 10,
+    "real": 10
+  },
+  "calibration": {
+    "images": 124,
+    "real": 60,
+    "additional_ai": 6
+  },
+  "before": {
+    "Berkeley camera photos": {
+      "images": 24,
+      "flagged": 2,
+      "correct_at_cutoff": 22
+    },
+    "MICC camera photos": {
+      "images": 24,
+      "flagged": 0,
+      "correct_at_cutoff": 24
+    },
+    "nano-pro": {
+      "images": 24,
+      "flagged": 6,
+      "correct_at_cutoff": 6
+    },
+    "gpt-image": {
+      "images": 24,
+      "flagged": 16,
+      "correct_at_cutoff": 16
+    }
+  },
+  "after": {
+    "Berkeley camera photos": {
+      "images": 24,
+      "flagged": 2,
+      "correct_at_cutoff": 22
+    },
+    "MICC camera photos": {
+      "images": 24,
+      "flagged": 0,
+      "correct_at_cutoff": 24
+    },
+    "nano-pro": {
+      "images": 24,
+      "flagged": 11,
+      "correct_at_cutoff": 11
+    },
+    "gpt-image": {
+      "images": 24,
+      "flagged": 21,
+      "correct_at_cutoff": 21
+    }
+  },
+  "additional_ai": 10,
+  "additional_false_flags": 0,
+  "images": [
+    {
+      "group": "Berkeley camera photos",
+      "image": "107072.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.0310404529698554
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "94095.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.3512860404577962
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "140006.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.9782483423534658
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "104010.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.8510641937438921
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "104055.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.42532774445001253
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "217013.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.8547751643578843
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "189006.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.0872998813279913
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "306052.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.26213262941642856
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "196088.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.236528780764146
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "228076.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.3724904443766053
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "23050.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -3.919657372672043
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "285022.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.4668639058342658
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "109055.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.025126755083510144
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "232076.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.3173296545374309
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "226060.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.855209674961191
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "145079.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.9766275249103917
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "281017.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -3.1940579755558747
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "14085.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.0134504155355075
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "130066.jpg",
+      "ai": false,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.2215517668285236
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "279005.jpg",
+      "ai": false,
+      "before": 1,
+      "after": 1,
+      "head_margin": 3.1535718699533906
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "69000.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.9322663898496151
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "181021.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.4576841754212286
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "17067.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.13864072506485892
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "10081.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.790487933618977
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF3_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -3.44182069146502
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1535_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.06633060058793205
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "IMG_32_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.902165095624428
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN2327_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.376662911562438
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN49_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.9737247823947635
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF14_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.0618327695224017
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF15_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.7948917922923209
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN46_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.8497355660435528
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1567_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.05761346395495304
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4836_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.9427576364184351
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF6_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.653320960432295
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "sony_67_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -3.4381469446055557
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1557_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.0238369821847983
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN2328_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.4080814016261463
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4835_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.9879840542472471
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN45_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.5881905610536786
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "P1000553_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.6803889203788032
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF8_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.463026734604424
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4823_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.7453318142510104
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN2329_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -2.327385367565324
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1539_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.5835848911050934
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF1_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.841389026039106
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "P1000293_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.9155611675009858
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN2320_scale.jpg",
+      "ai": false,
+      "before": 0,
+      "after": 0,
+      "head_margin": -1.9793465489650583
+    },
+    {
+      "group": "nano-pro",
+      "image": "66.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.024829254725181826
+    },
+    {
+      "group": "nano-pro",
+      "image": "81.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.0851340658244859
+    },
+    {
+      "group": "nano-pro",
+      "image": "61.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.2735004198274384
+    },
+    {
+      "group": "nano-pro",
+      "image": "68.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.742766185232987
+    },
+    {
+      "group": "nano-pro",
+      "image": "65.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.801657338860634
+    },
+    {
+      "group": "nano-pro",
+      "image": "78.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.615613506372911
+    },
+    {
+      "group": "nano-pro",
+      "image": "67.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.6504515080805384
+    },
+    {
+      "group": "nano-pro",
+      "image": "77.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.0589004738768817
+    },
+    {
+      "group": "nano-pro",
+      "image": "74.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.032465630712596
+    },
+    {
+      "group": "nano-pro",
+      "image": "63.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.3849960432404256
+    },
+    {
+      "group": "nano-pro",
+      "image": "83.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 1.9622845372706217
+    },
+    {
+      "group": "nano-pro",
+      "image": "72.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.1672188024105767
+    },
+    {
+      "group": "nano-pro",
+      "image": "71.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.2948458071966777
+    },
+    {
+      "group": "nano-pro",
+      "image": "62.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.5516534871322984
+    },
+    {
+      "group": "nano-pro",
+      "image": "82.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.4954400481428234
+    },
+    {
+      "group": "nano-pro",
+      "image": "76.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.2672070723761943
+    },
+    {
+      "group": "nano-pro",
+      "image": "75.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.08833859676062739
+    },
+    {
+      "group": "nano-pro",
+      "image": "60.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.8124001420476685
+    },
+    {
+      "group": "nano-pro",
+      "image": "70.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.2465145180791675
+    },
+    {
+      "group": "nano-pro",
+      "image": "64.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.8168637472360183
+    },
+    {
+      "group": "nano-pro",
+      "image": "69.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": -0.028323409005238
+    },
+    {
+      "group": "nano-pro",
+      "image": "80.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 1.9978817481776412
+    },
+    {
+      "group": "nano-pro",
+      "image": "79.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.37411035700982764
+    },
+    {
+      "group": "nano-pro",
+      "image": "73.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.5401024323267718
+    },
+    {
+      "group": "gpt-image",
+      "image": "78.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.497224374806525
+    },
+    {
+      "group": "gpt-image",
+      "image": "77.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.5981318185593723
+    },
+    {
+      "group": "gpt-image",
+      "image": "79.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 3.5919910853934907
+    },
+    {
+      "group": "gpt-image",
+      "image": "72.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.330072471554699
+    },
+    {
+      "group": "gpt-image",
+      "image": "60.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.0699107492435553
+    },
+    {
+      "group": "gpt-image",
+      "image": "74.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 6.624786543958006
+    },
+    {
+      "group": "gpt-image",
+      "image": "63.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 1.9366410630383997
+    },
+    {
+      "group": "gpt-image",
+      "image": "67.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 3.1227589628930663
+    },
+    {
+      "group": "gpt-image",
+      "image": "82.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.109528248868865
+    },
+    {
+      "group": "gpt-image",
+      "image": "68.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 5.0849490990197115
+    },
+    {
+      "group": "gpt-image",
+      "image": "66.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 3.2164857661198845
+    },
+    {
+      "group": "gpt-image",
+      "image": "64.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.142091981269986
+    },
+    {
+      "group": "gpt-image",
+      "image": "75.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.058525339372364
+    },
+    {
+      "group": "gpt-image",
+      "image": "71.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.069237639028868
+    },
+    {
+      "group": "gpt-image",
+      "image": "61.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 1.2034685611391949
+    },
+    {
+      "group": "gpt-image",
+      "image": "73.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.7777938761899268
+    },
+    {
+      "group": "gpt-image",
+      "image": "62.img",
+      "ai": true,
+      "before": 0,
+      "after": 0,
+      "head_margin": 0.47971174417383944
+    },
+    {
+      "group": "gpt-image",
+      "image": "83.img",
+      "ai": true,
+      "before": 0,
+      "after": 1,
+      "head_margin": 2.195845222228315
+    },
+    {
+      "group": "gpt-image",
+      "image": "80.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.2862936965346137
+    },
+    {
+      "group": "gpt-image",
+      "image": "65.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.846603792512622
+    },
+    {
+      "group": "gpt-image",
+      "image": "69.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.952059884248949
+    },
+    {
+      "group": "gpt-image",
+      "image": "76.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 2.330653702274154
+    },
+    {
+      "group": "gpt-image",
+      "image": "70.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 4.944669238460049
+    },
+    {
+      "group": "gpt-image",
+      "image": "81.img",
+      "ai": true,
+      "before": 1,
+      "after": 1,
+      "head_margin": 5.731960239662705
+    }
+  ]
+}

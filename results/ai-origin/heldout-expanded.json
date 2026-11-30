@@ -1,0 +1,818 @@
+{
+  "previous": {
+    "Berkeley camera photos": {
+      "images": 24,
+      "flagged": 1,
+      "correct_at_cutoff": 23
+    },
+    "MICC camera photos": {
+      "images": 24,
+      "flagged": 0,
+      "correct_at_cutoff": 24
+    },
+    "nano-pro": {
+      "images": 24,
+      "flagged": 6,
+      "correct_at_cutoff": 6
+    },
+    "gpt-image": {
+      "images": 24,
+      "flagged": 14,
+      "correct_at_cutoff": 14
+    }
+  },
+  "updated": {
+    "Berkeley camera photos": {
+      "images": 24,
+      "flagged": 1,
+      "correct_at_cutoff": 23
+    },
+    "MICC camera photos": {
+      "images": 24,
+      "flagged": 0,
+      "correct_at_cutoff": 24
+    },
+    "nano-pro": {
+      "images": 24,
+      "flagged": 8,
+      "correct_at_cutoff": 8
+    },
+    "gpt-image": {
+      "images": 24,
+      "flagged": 16,
+      "correct_at_cutoff": 16
+    }
+  },
+  "false_example_matches": 0,
+  "images": [
+    {
+      "group": "Berkeley camera photos",
+      "image": "206097.jpg",
+      "ai": false,
+      "center": -12.077109336853027,
+      "expanded": -12.077109336853027,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "105027.jpg",
+      "ai": false,
+      "center": -6.770234107971191,
+      "expanded": -6.770234107971191,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "335094.jpg",
+      "ai": false,
+      "center": -10.393572807312012,
+      "expanded": -10.393572807312012,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "100039.jpg",
+      "ai": false,
+      "center": -8.381269454956055,
+      "expanded": -8.381269454956055,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "376086.jpg",
+      "ai": false,
+      "center": -9.084242820739746,
+      "expanded": -9.084242820739746,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "223060.jpg",
+      "ai": false,
+      "center": 4.514828681945801,
+      "expanded": 4.514828681945801,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "175083.jpg",
+      "ai": false,
+      "center": -7.074717044830322,
+      "expanded": -7.074717044830322,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "306051.jpg",
+      "ai": false,
+      "center": -2.4025192260742188,
+      "expanded": -2.4025192260742188,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "346016.jpg",
+      "ai": false,
+      "center": -8.502744674682617,
+      "expanded": -8.502744674682617,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "41029.jpg",
+      "ai": false,
+      "center": -8.188735961914062,
+      "expanded": -8.188735961914062,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "246009.jpg",
+      "ai": false,
+      "center": -8.224800109863281,
+      "expanded": -8.224800109863281,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "69007.jpg",
+      "ai": false,
+      "center": -5.721039295196533,
+      "expanded": -5.721039295196533,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "147080.jpg",
+      "ai": false,
+      "center": -9.747066497802734,
+      "expanded": -9.747066497802734,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "388067.jpg",
+      "ai": false,
+      "center": -7.444280624389648,
+      "expanded": -7.444280624389648,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "198087.jpg",
+      "ai": false,
+      "center": -8.994063377380371,
+      "expanded": -8.994063377380371,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "384022.jpg",
+      "ai": false,
+      "center": -12.570479393005371,
+      "expanded": -12.570479393005371,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "3063.jpg",
+      "ai": false,
+      "center": -9.683287620544434,
+      "expanded": -9.683287620544434,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "259060.jpg",
+      "ai": false,
+      "center": -11.13599681854248,
+      "expanded": -11.13599681854248,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "226033.jpg",
+      "ai": false,
+      "center": -12.4488525390625,
+      "expanded": -12.4488525390625,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "187099.jpg",
+      "ai": false,
+      "center": -8.339190483093262,
+      "expanded": -8.339190483093262,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "141012.jpg",
+      "ai": false,
+      "center": -3.13366436958313,
+      "expanded": -3.13366436958313,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "326025.jpg",
+      "ai": false,
+      "center": -2.9418303966522217,
+      "expanded": -2.9418303966522217,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "106047.jpg",
+      "ai": false,
+      "center": -5.762664794921875,
+      "expanded": -5.762664794921875,
+      "labeled_example_match": null
+    },
+    {
+      "group": "Berkeley camera photos",
+      "image": "365072.jpg",
+      "ai": false,
+      "center": -13.220845222473145,
+      "expanded": -13.220845222473145,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4821_scale.jpg",
+      "ai": false,
+      "center": -10.026820182800293,
+      "expanded": -10.026820182800293,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_0812_scale.jpg",
+      "ai": false,
+      "center": -6.48569917678833,
+      "expanded": -6.48569917678833,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "sony_72_scale.jpg",
+      "ai": false,
+      "center": -7.024672985076904,
+      "expanded": -7.024672985076904,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN47_scale.jpg",
+      "ai": false,
+      "center": -9.722467422485352,
+      "expanded": -9.722467422485352,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "nikon_7_scale.jpg",
+      "ai": false,
+      "center": -4.626634120941162,
+      "expanded": -4.626634120941162,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF13_scale.jpg",
+      "ai": false,
+      "center": -12.441542625427246,
+      "expanded": -12.441542625427246,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "P1000213_scale.jpg",
+      "ai": false,
+      "center": -6.278040885925293,
+      "expanded": -6.278040885925293,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4841_scale.jpg",
+      "ai": false,
+      "center": -10.145791053771973,
+      "expanded": -10.145791053771973,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4814_scale.jpg",
+      "ai": false,
+      "center": -10.055984497070312,
+      "expanded": -10.055984497070312,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1573_scale.jpg",
+      "ai": false,
+      "center": -9.395853996276855,
+      "expanded": -9.395853996276855,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1554_scale.jpg",
+      "ai": false,
+      "center": -5.42771053314209,
+      "expanded": -5.42771053314209,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN2325_scale.jpg",
+      "ai": false,
+      "center": -9.394461631774902,
+      "expanded": -9.394461631774902,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4853_scale.jpg",
+      "ai": false,
+      "center": -7.428588390350342,
+      "expanded": -7.428588390350342,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "sony_64_scale.jpg",
+      "ai": false,
+      "center": -11.728184700012207,
+      "expanded": -11.728184700012207,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4842_scale.jpg",
+      "ai": false,
+      "center": -4.639192581176758,
+      "expanded": -4.639192581176758,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1595_scale.jpg",
+      "ai": false,
+      "center": -11.003348350524902,
+      "expanded": -11.003348350524902,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4848_scale.jpg",
+      "ai": false,
+      "center": -11.494668960571289,
+      "expanded": -11.494668960571289,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN41_scale.jpg",
+      "ai": false,
+      "center": -9.422765731811523,
+      "expanded": -9.422765731811523,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF4_scale.jpg",
+      "ai": false,
+      "center": -10.921221733093262,
+      "expanded": -10.921221733093262,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4822_scale.jpg",
+      "ai": false,
+      "center": -0.7827372550964355,
+      "expanded": -0.7827372550964355,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCN48_scale.jpg",
+      "ai": false,
+      "center": -9.715489387512207,
+      "expanded": -9.715489387512207,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "CRW_4820_scale.jpg",
+      "ai": false,
+      "center": -6.997079372406006,
+      "expanded": -6.997079372406006,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSC_1568_scale.jpg",
+      "ai": false,
+      "center": -9.691877365112305,
+      "expanded": -9.691877365112305,
+      "labeled_example_match": null
+    },
+    {
+      "group": "MICC camera photos",
+      "image": "DSCF10_scale.jpg",
+      "ai": false,
+      "center": -9.668601989746094,
+      "expanded": -9.668601989746094,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "36.img",
+      "ai": true,
+      "center": -0.26839229464530945,
+      "expanded": 1.4455347061157227,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "40.img",
+      "ai": true,
+      "center": 4.406647205352783,
+      "expanded": 4.406647205352783,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "51.img",
+      "ai": true,
+      "center": 2.7702956199645996,
+      "expanded": 2.7702956199645996,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "59.img",
+      "ai": true,
+      "center": -5.67866325378418,
+      "expanded": -5.67866325378418,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "55.img",
+      "ai": true,
+      "center": -3.8502023220062256,
+      "expanded": -3.8502023220062256,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "58.img",
+      "ai": true,
+      "center": -1.6651748418807983,
+      "expanded": -1.6651748418807983,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "53.img",
+      "ai": true,
+      "center": -2.626622438430786,
+      "expanded": -2.626622438430786,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "42.img",
+      "ai": true,
+      "center": 5.27972936630249,
+      "expanded": 5.27972936630249,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "41.img",
+      "ai": true,
+      "center": -8.467253684997559,
+      "expanded": -8.467253684997559,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "54.img",
+      "ai": true,
+      "center": -2.8414132595062256,
+      "expanded": -2.8414132595062256,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "38.img",
+      "ai": true,
+      "center": -6.78467321395874,
+      "expanded": -6.78467321395874,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "57.img",
+      "ai": true,
+      "center": 4.940001487731934,
+      "expanded": 4.940001487731934,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "48.img",
+      "ai": true,
+      "center": -1.2272469997406006,
+      "expanded": -1.2272469997406006,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "44.img",
+      "ai": true,
+      "center": -1.1180533170700073,
+      "expanded": -1.1180533170700073,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "50.img",
+      "ai": true,
+      "center": -7.916807651519775,
+      "expanded": -7.916807651519775,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "49.img",
+      "ai": true,
+      "center": -0.618671178817749,
+      "expanded": -0.618671178817749,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "43.img",
+      "ai": true,
+      "center": 1.9848017692565918,
+      "expanded": 1.9848017692565918,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "39.img",
+      "ai": true,
+      "center": -0.8618355393409729,
+      "expanded": -0.8618355393409729,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "37.img",
+      "ai": true,
+      "center": -6.003391742706299,
+      "expanded": -6.003391742706299,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "45.img",
+      "ai": true,
+      "center": -2.44992733001709,
+      "expanded": -2.44992733001709,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "56.img",
+      "ai": true,
+      "center": 5.501437664031982,
+      "expanded": 5.501437664031982,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "52.img",
+      "ai": true,
+      "center": -4.968278884887695,
+      "expanded": -4.968278884887695,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "46.img",
+      "ai": true,
+      "center": -0.3135073184967041,
+      "expanded": 0.20289282500743866,
+      "labeled_example_match": null
+    },
+    {
+      "group": "nano-pro",
+      "image": "47.img",
+      "ai": true,
+      "center": -0.708550751209259,
+      "expanded": -0.708550751209259,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "43.img",
+      "ai": true,
+      "center": 1.40171480178833,
+      "expanded": 1.40171480178833,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "55.img",
+      "ai": true,
+      "center": -0.8324010968208313,
+      "expanded": 3.3291585445404053,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "44.img",
+      "ai": true,
+      "center": -2.055234670639038,
+      "expanded": -2.055234670639038,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "38.img",
+      "ai": true,
+      "center": 1.550610899925232,
+      "expanded": 1.550610899925232,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "40.img",
+      "ai": true,
+      "center": -1.3528386354446411,
+      "expanded": -1.3528386354446411,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "49.img",
+      "ai": true,
+      "center": -0.963189959526062,
+      "expanded": 1.2797677516937256,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "52.img",
+      "ai": true,
+      "center": -1.5447547435760498,
+      "expanded": -1.5447547435760498,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "48.img",
+      "ai": true,
+      "center": 6.445377349853516,
+      "expanded": 6.445377349853516,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "53.img",
+      "ai": true,
+      "center": 0.9545300602912903,
+      "expanded": 0.9545300602912903,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "46.img",
+      "ai": true,
+      "center": 8.486692428588867,
+      "expanded": 8.486692428588867,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "45.img",
+      "ai": true,
+      "center": 4.8353166580200195,
+      "expanded": 4.8353166580200195,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "58.img",
+      "ai": true,
+      "center": 3.438272714614868,
+      "expanded": 3.438272714614868,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "41.img",
+      "ai": true,
+      "center": -0.9406877160072327,
+      "expanded": -0.9406877160072327,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "50.img",
+      "ai": true,
+      "center": -2.2989978790283203,
+      "expanded": -2.2989978790283203,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "47.img",
+      "ai": true,
+      "center": -6.458480358123779,
+      "expanded": -6.458480358123779,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "51.img",
+      "ai": true,
+      "center": 9.059863090515137,
+      "expanded": 9.059863090515137,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "37.img",
+      "ai": true,
+      "center": 5.441850662231445,
+      "expanded": 5.441850662231445,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "36.img",
+      "ai": true,
+      "center": -0.0661248192191124,
+      "expanded": -0.0661248192191124,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "56.img",
+      "ai": true,
+      "center": 1.7807968854904175,
+      "expanded": 1.7807968854904175,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "57.img",
+      "ai": true,
+      "center": 2.164966344833374,
+      "expanded": 2.164966344833374,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "54.img",
+      "ai": true,
+      "center": 2.6056711673736572,
+      "expanded": 2.6056711673736572,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "39.img",
+      "ai": true,
+      "center": -4.1499834060668945,
+      "expanded": -4.1499834060668945,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "59.img",
+      "ai": true,
+      "center": 2.205726146697998,
+      "expanded": 2.205726146697998,
+      "labeled_example_match": null
+    },
+    {
+      "group": "gpt-image",
+      "image": "42.img",
+      "ai": true,
+      "center": 5.837109088897705,
+      "expanded": 5.837109088897705,
+      "labeled_example_match": null
+    }
+  ],
+  "labeled_image_reexport_matched": true
+}

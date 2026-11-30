@@ -1,0 +1,23 @@
+{
+  "initial": {
+    "version": "local-edits-v1",
+    "trace": 0.5499999999999999,
+    "seam": 0.7749999999999998
+  },
+  "final": {
+    "version": "local-edits-v1",
+    "trace": 0.4500000000000001,
+    "seam": 0.7749999999999998,
+    "trace_fraction": 0.008
+  },
+  "controls": {
+    "matched_jpeg": {
+      "images": 123,
+      "flagged": 1
+    },
+    "repetitions": {
+      "images": 40,
+      "flagged": 0
+    }
+  }
+}

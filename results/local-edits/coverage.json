@@ -1,0 +1,28 @@
+{
+  "dataset": "COVERAGE reserved pairs",
+  "mask": "destination only",
+  "metrics": {
+    "clean": {
+      "images": 60,
+      "any_highlight": 5,
+      "localized_iou_10": 0,
+      "outside_pixels": 37328,
+      "marked_pixels": 37328,
+      "reference_pixels": 0,
+      "precision": 0.0,
+      "recall": null,
+      "pixel_f_half": 0.0
+    },
+    "edited": {
+      "images": 60,
+      "any_highlight": 36,
+      "localized_iou_10": 22,
+      "outside_pixels": 936468,
+      "marked_pixels": 1772912,
+      "reference_pixels": 4857643,
+      "precision": 0.4717910420821789,
+      "recall": 0.17219132818117758,
+      "pixel_f_half": 0.34999733456989207
+    }
+  }
+}
