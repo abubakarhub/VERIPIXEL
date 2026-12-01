@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { AlertCircle, ArrowRight, Check, ChevronDown, Clock3, Download, FileImage, FolderOpen, ImagePlus, Layers, LoaderCircle, Maximize, ScanLine, SlidersHorizontal, UploadCloud, X, ZoomIn } from "lucide-react";
+import { AlertCircle, ArrowRight, Camera, Check, ChevronDown, Clock3, Download, FileImage, FolderOpen, ImagePlus, Layers, LoaderCircle, Maximize, ScanLine, SlidersHorizontal, UploadCloud, X, ZoomIn } from "lucide-react";
 import { getJson, parseJson } from "../api";
 import OverlayGuide from "../components/OverlayGuide";
 import CopyComparison from "../components/CopyComparison";
@@ -208,6 +208,31 @@ function Evidence({item, copyRegions, onNew, onInspect}: {
   </div>;
 }
 
+async function prepareCameraPhoto(file: File): Promise<File> {
+  const url = URL.createObjectURL(file);
+  try {
+    const image = new Image();
+    image.src = url;
+    await image.decode();
+    const { naturalWidth: width, naturalHeight: height } = image;
+    const [maxWidth, maxHeight] = width >= height ? [1600, 1200] : [1200, 1600];
+    const scale = Math.min(1, maxWidth / width, maxHeight / height);
+    if (scale === 1 && (file.type === "image/jpeg" || file.type === "image/png")) return file;
+
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.max(1, Math.round(width * scale));
+    canvas.height = Math.max(1, Math.round(height * scale));
+    const context = canvas.getContext("2d");
+    if (!context) throw new Error("Could not prepare the camera photo.");
+    context.drawImage(image, 0, 0, canvas.width, canvas.height);
+    const jpeg = await new Promise<Blob | null>(resolve => canvas.toBlob(resolve, "image/jpeg", 0.92));
+    if (!jpeg) throw new Error("Could not encode the camera photo.");
+    return new File([jpeg], `camera-${canvas.width}x${canvas.height}.jpg`, {type: "image/jpeg"});
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
 export default function Analyze({analysis,samples,selectedSample,startNew,onAnalyzed,onInspect}:Props) {
   const [choosing, setChoosing] = useState(!analysis || !!selectedSample);
   const [source, setSource] = useState<File | Sample | null>(selectedSample ?? null);
@@ -219,6 +244,7 @@ export default function Analyze({analysis,samples,selectedSample,startNew,onAnal
   const [drag, setDrag] = useState(false);
   const [limits, setLimits] = useState<{max_bytes:number;max_pixels:number;max_side:number} | null>(null);
   const input = useRef<HTMLInputElement>(null);
+  const cameraInput = useRef<HTMLInputElement>(null);
   const previousNew = useRef(startNew);
   useEffect(() => {
     if (analysis && !selectedSample) setChoosing(false);
@@ -242,8 +268,20 @@ export default function Analyze({analysis,samples,selectedSample,startNew,onAnal
   }, [source]);
   function chooseFile(file?:File) {
     if (!file) return;
-    if (limits && file.size > limits.max_bytes) {setError("This file exceeds the local byte limit.");return;}
+    if (limits && file.size > limits.max_bytes) {setError("This file exceeds the upload size limit.");return;}
     setError("");setSource(file);setChoosing(true);
+  }
+  async function chooseCameraPhoto(file?: File) {
+    if (!file || pending) return;
+    setError("");
+    setPending("Preparing camera photo…");
+    try {
+      chooseFile(await prepareCameraPhoto(file));
+    } catch {
+      setError("Could not open the camera photo. Try capturing it again or upload a JPEG or PNG.");
+    } finally {
+      setPending("");
+    }
   }
   async function analyze() {
     if (!source || pending) return;
@@ -280,6 +318,8 @@ export default function Analyze({analysis,samples,selectedSample,startNew,onAnal
       <header className="an-panel-head"><h2><FileImage size={18}/> Source image</h2><span>JPEG / PNG</span></header>
       <input ref={input} type="file" accept="image/jpeg,image/png" aria-label="Choose image file" className="sr-only"
         onChange={e=>{chooseFile(e.target.files?.[0]);e.target.value="";}}/>
+      <input ref={cameraInput} type="file" accept="image/*" capture="environment" hidden
+        onChange={e=>{void chooseCameraPhoto(e.target.files?.[0]);e.target.value="";}}/>
       {source ? <div className="an-chosen"><div className="an-selected-photo"><img src={preview} alt={srcName || "Selected image"} /></div>
         <div><span><FileImage size={15}/> {srcName}</span><button className="an-icon" aria-label="Remove selected image" title="Remove selected image" disabled={!!pending} onClick={()=>setSource(null)}><X size={15}/></button></div></div>
         : <button disabled={!!pending} className={`an-drop ${drag ? "dragging":""}`} onClick={()=>input.current?.click()}
@@ -287,6 +327,12 @@ export default function Analyze({analysis,samples,selectedSample,startNew,onAnal
           onDrop={e=>{e.preventDefault();setDrag(false);chooseFile(e.dataTransfer.files[0]);}}>
           <span className="an-drop-icon"><UploadCloud size={29} strokeWidth={1.5}/></span><strong>Drop an image here</strong>
           <span>or browse files on your device</span>{limits && <small>Up to {Math.floor(limits.max_bytes/1048576)} MiB · {limits.max_pixels/1000000} megapixels</small>}</button>}
+      <div className="an-camera-action">
+        <button type="button" className="an-btn" disabled={!!pending} onClick={()=>cameraInput.current?.click()}>
+          <Camera size={16}/> Take photo
+        </button>
+        <p>Camera photos fit within 1600 × 1200 px or 1200 × 1600 px in portrait. Resized captures are saved as JPEG.</p>
+      </div>
       <details className="an-settings"><summary><SlidersHorizontal size={16}/> Detector settings <ChevronDown size={15}/></summary>
         <label>JPEG recompression quality <input type="number" min="1" max="100" value={quality} onChange={e=>setQuality(e.target.valueAsNumber)}/></label>
         <label>Noise block size <select value={block} onChange={e=>setBlock(+e.target.value)}>{[8,16,32,64,128].map(v=><option key={v}>{v}</option>)}</select></label>
