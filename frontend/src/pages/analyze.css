@@ -254,6 +254,14 @@
 [data-theme="light"] .an-ai-score { color: #ab1d2d; }
 .an-ai-result-score { margin-top: 8px; color: var(--muted); font-size: 12px; line-height: 1.55; }
 .an-ai-result-score p { margin-top: 4px; }
+.an-assessment > div:last-child { min-width: 0; }
+.an-score-details { margin-top: 12px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.an-score-details summary { display: inline-flex; align-items: center; gap: 7px; color: var(--accent); cursor: pointer; }
+.an-score-details[open] summary svg { transform: rotate(180deg); }
+.an-score-details p { margin-top: 8px; }
+.an-score-details table { width: 100%; border-collapse: collapse; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.an-score-details :is(th,td) { padding: 6px; border-bottom: 1px solid var(--line); text-align: right; }
+.an-score-details th:first-child { text-align: left; }
 .an-method-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; }
 .an-method { display: flex; flex-direction: column; padding: 16px; }
 .an-method > div { display: flex; justify-content: space-between; align-items: center; gap: 12px; }

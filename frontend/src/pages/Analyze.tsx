@@ -24,6 +24,34 @@ const methods: Record<string, string> = {
 const editLabels = { "copy-move": "Copy-move", splice: "Splice", brightness: "Brightness edit" };
 const score = (value: number | null) => value === null ? "—" : (100 * value).toFixed(1);
 
+function ScoreBreakdown({item}: {item: Analysis}) {
+  const available = (name: string) => {
+    const detector = item.detectors[name];
+    return detector?.applicable ? detector.score : null;
+  };
+  const copyScores = [available("sift"), available("orb")].filter((value): value is number => value != null);
+  const signals = [
+    {key: "copy_move", label: "Copy-move (stronger of SIFT and ORB)", value: copyScores.length ? Math.max(...copyScores) : null},
+    {key: "ela", label: "JPEG recompression (ELA)", value: available("ela")},
+    {key: "noise", label: "Local noise", value: available("noise")},
+    {key: "dct", label: "Block frequencies (DCT)", value: available("dct")},
+  ];
+  return <details className="an-score-details">
+    <summary>How the edit evidence score is calculated <ChevronDown size={15}/></summary>
+    <p>VeriPixel multiplies each signal score by its weight and adds the points. Stronger signals add more points. When a signal is unavailable, the remaining weights are scaled to add up to 100%.</p>
+    <table aria-label="Edit evidence score breakdown">
+      <thead><tr><th scope="col">Signal</th><th scope="col">Score</th><th scope="col">Weight</th><th scope="col">Points</th></tr></thead>
+      <tbody>{signals.map(({key,label,value})=>{
+        const weight = item.fusion.weights[key] ?? 0;
+        return <tr key={key}><th scope="row">{label}</th><td>{score(value)}</td>
+          <td>{(weight*100).toFixed(1)}%</td><td>{value == null ? "—" : score(value*weight)}</td></tr>;
+      })}</tbody>
+      <tfoot><tr><th scope="row" colSpan={3}>Total out of 100</th><td>{score(item.fusion.score)}</td></tr></tfoot>
+    </table>
+    <p>Below 40 is low, 40 to under 70 is moderate, and 70 or above is high. If the available signals cover less than 60% of the configured weight, the result is inconclusive. Table values are rounded.</p>
+  </details>;
+}
+
 function Evidence({item, copyRegions, onNew, onInspect}: {
   item: Analysis;
   copyRegions?: CopyRegions;
@@ -109,10 +137,15 @@ function Evidence({item, copyRegions, onNew, onInspect}: {
           <span>{adjusted ? "AI score with label" : "Model score"} <strong className="an-ai-score">{(displayScore * 100).toFixed(1)} out of 100</strong>
             {!adjusted && origin && <> · {origin.model}</>}</span>
           {adjusted && origin?.score != null && <p>
-            Original model score {(origin.score * 100).toFixed(1)} out of 100. {adjusted.model} also saw AI-like evidence
-            with a score of {(adjusted.evidence * 100).toFixed(1)} out of 100.
+            Original model score {score(origin.score)} out of 100. Your AI label added {score(adjusted.score-origin.score)} points
+            with supporting pixel evidence of {score(adjusted.evidence)} out of 100 from {adjusted.model}.
           </p>}
         </div>}
+        {displayScore != null && <details className="an-score-details">
+          <summary>What the AI score means <ChevronDown size={15}/></summary>
+          <p>The model looks at patterns across the whole image and maps its output to a 0–100 scale. Higher scores mean stronger AI-like patterns. Lower scores mean the model saw weaker signs. An image can still be AI-generated with a low score.</p>
+          <p>An AI label can raise the displayed score when the supporting pixel score reaches 50 out of 100. The increase is larger when the supporting evidence is stronger and the original score has more room to rise.</p>
+        </details>}
         {origin?.status === "inconclusive" && <p>{learnedLabel
           ? "The pixel check alone was inconclusive. The result above uses the local training label."
           : "Inconclusive means VeriPixel is unsure whether AI made this image."}</p>}
@@ -193,6 +226,7 @@ function Evidence({item, copyRegions, onNew, onInspect}: {
       <div><p className="an-kicker">FUSED EVIDENCE</p><div className="an-score">{score(item.fusion.score)} <small>/ 100</small></div>
         <span className={`an-status is-${item.fusion.status}`}>{item.fusion.status} evidence</span></div>
       <div><h2>Evidence assessment</h2><p>{item.fusion.explanation}</p><small>Available fusion weight · {(item.fusion.coverage*100).toFixed(0)}%</small>
+        <ScoreBreakdown item={item}/>
         {item.trained_fusion && <p>{item.trained_fusion.description} ({item.trained_fusion.algorithm}) · {score(item.trained_fusion.score)}/100. Training set · {item.trained_fusion.training_dataset}.</p>}</div>
     </section>
     <div className="an-results-head"><h2>Detector findings</h2><a className="an-btn" href={`/api/report/${item.id}`} download><Download size={15}/> Export PDF</a></div>
